@@ -1,0 +1,518 @@
+{
+ "title": "Try it",
+ "show": "world",
+ "format": "4.160",
+ "physics": 8,
+ "result": "simulated",
+ "about": "Halt und Raste sind berechnet. Lichterkennung ist angenommen, die Wartezeit von 30 s auf 4 s verkürzt.",
+ "scaleProp": false,
+ "place": "hallway",
+ "design": {
+  "fixed": true,
+  "at": [
+   0,
+   0,
+   "1.3 m"
+  ],
+  "hollow": [
+   "grundplatte",
+   "halter"
+  ],
+  "bends": [
+   {
+    "part": "grundplatte",
+    "from": [
+     "6 mm",
+     "-16.6 mm",
+     "-6.5 mm"
+    ],
+    "to": [
+     "20.5 mm",
+     "-13.5 mm",
+     "1 mm"
+    ]
+   }
+  ]
+ },
+ "props": {
+  "boiler": {
+   "fixed": true,
+   "at": [
+    "grundplatte",
+    0,
+    "200 mm",
+    "-187 mm"
+   ],
+   "shapes": [
+    {
+     "box": [
+      "450 mm",
+      "850 mm",
+      "360 mm"
+     ],
+     "round": "12 mm",
+     "color": "#f1f1ee",
+     "material": "steel",
+     "finish": "matte"
+    }
+   ]
+  },
+  "flap": {
+   "fixed": true,
+   "at": [
+    "grundplatte",
+    0,
+    "-20 mm",
+    "-7.3 mm"
+   ],
+   "shapes": [
+    {
+     "box": [
+      "400 mm",
+      "150 mm",
+      "3 mm"
+     ],
+     "round": "1 mm",
+     "color": "#3a3c40",
+     "material": "ABS"
+    }
+   ]
+  },
+  "boiler_red": {
+   "fixed": true,
+   "at": [
+    "grundplatte",
+    "-grundplatte.pitch / 2",
+    0,
+    "-5.6 mm"
+   ],
+   "shapes": [
+    {
+     "cylinder": [
+      "3.4 mm",
+      "1 mm"
+     ],
+     "ghost": true,
+     "color": "#4a1512"
+    }
+   ]
+  },
+  "boiler_green": {
+   "fixed": true,
+   "at": [
+    "grundplatte",
+    "grundplatte.pitch / 2",
+    0,
+    "-5.6 mm"
+   ],
+   "shapes": [
+    {
+     "cylinder": [
+      "3.4 mm",
+      "1 mm"
+     ],
+     "ghost": true,
+     "color": "#123d1c"
+    }
+   ]
+  },
+  "fault_key": {
+   "fixed": true,
+   "at": [
+    "grundplatte",
+    "-62 mm",
+    "4 mm",
+    "-3.8 mm"
+   ],
+   "shapes": [
+    {
+     "cylinder": [
+      "15 mm",
+      "4 mm"
+     ],
+     "color": "#c9ccd0",
+     "material": "ABS"
+    }
+   ]
+  },
+  "key_label": {
+   "fixed": true,
+   "at": [
+    "grundplatte",
+    "-62 mm",
+    "-13 mm",
+    "-5.6 mm"
+   ],
+   "shapes": [
+    {
+     "box": [
+      "30 mm",
+      "8 mm",
+      "0.6 mm"
+     ],
+     "color": "#3a3c40",
+     "text": "Störung",
+     "ink": "#e8e8e8",
+     "ghost": true
+    }
+   ]
+  },
+  "phone": {
+   "fixed": true,
+   "at": [
+    "grundplatte",
+    "104 mm",
+    "2 mm",
+    "-1.8 mm"
+   ],
+   "shapes": [
+    {
+     "box": [
+      "72 mm",
+      "148 mm",
+      "8 mm"
+     ],
+     "round": "3 mm",
+     "color": "#17181a",
+     "material": "glass",
+     "finish": "gloss"
+    }
+   ]
+  },
+  "notice": {
+   "fixed": true,
+   "at": [
+    "grundplatte",
+    "104 mm",
+    "24 mm",
+    "2.4 mm"
+   ],
+   "shapes": [
+    {
+     "box": [
+      "64 mm",
+      "24 mm",
+      "0.6 mm"
+     ],
+     "color": "#26384d",
+     "ghost": true
+    }
+   ]
+  },
+  "usb_plug": {
+   "on": "halter",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "shapes": [
+    {
+     "box": [
+      "19 mm",
+      "10.5 mm",
+      "7.5 mm"
+     ],
+     "round": "1.5 mm",
+     "at": [
+      "27.6 mm",
+      "-1.2 mm",
+      "4.6 mm"
+     ],
+     "color": "#e4e4e2",
+     "material": "plastic",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "36 mm",
+       "-1.2 mm",
+       "4.6 mm"
+      ],
+      [
+       "44 mm",
+       "-3 mm",
+       "4.6 mm"
+      ],
+      [
+       "48 mm",
+       "-14 mm",
+       "3 mm"
+      ],
+      [
+       "47 mm",
+       "-45 mm",
+       "0 mm"
+      ],
+      [
+       "46 mm",
+       "-150 mm",
+       "0 mm"
+      ]
+     ],
+     "d": "3.4 mm",
+     "color": "#e4e4e2",
+     "ghost": true
+    }
+   ]
+  }
+ },
+ "joints": {
+  "slide": {
+   "sound": "plain",
+   "friction": "0.5 N"
+  }
+ },
+ "grips": {
+  "halter": {
+   "kind": "pinch",
+   "at": [
+    0,
+    "2.7 mm",
+    "4 mm"
+   ],
+   "from": [
+    0,
+    0,
+    1
+   ],
+   "thumb": [
+    0,
+    -1,
+    0
+   ]
+  },
+  "fault_key": {
+   "kind": "finger",
+   "at": [
+    0,
+    0,
+    "2 mm"
+   ],
+   "from": [
+    0,
+    0,
+    1
+   ]
+  }
+ },
+ "camera": {
+  "from": [
+   "14 deg",
+   "9 deg"
+  ],
+  "at": [
+   "grundplatte",
+   "26 mm",
+   "-4 mm",
+   0
+  ],
+  "span": "275 mm"
+ },
+ "electronics": {
+  "sensors": {
+   "key": {
+    "touch": "fault_key"
+   },
+   "pos": {
+    "joint": "slide"
+   }
+  },
+  "loop": {
+   "fault": "mod(fault + rose(key > 0.2 N), 2)",
+   "blink": "fault * (mod(time, 1 s) < 0.5 s)",
+   "seated": "pos < 1.5 mm",
+   "see_red": "blink * seated",
+   "see_green": "seated",
+   "bridged": "max(see_red, bridged * (held(not(see_red)) < 1.5 s))",
+   "alarm": "held(bridged) > 4 s",
+   "dark": "held(not(see_green)) > 4 s"
+  },
+  "outputs": [
+   {
+    "change": "boiler_green",
+    "glow": 1,
+    "color": "#3dff6a"
+   },
+   {
+    "change": "boiler_red",
+    "when": "blink",
+    "glow": 1,
+    "color": "#ff3b30"
+   },
+   {
+    "change": "led_gruen",
+    "when": "see_green",
+    "glow": 1,
+    "color": "#3ddc62"
+   },
+   {
+    "change": "led_gruen",
+    "when": "not(see_green)",
+    "glow": 0,
+    "color": "#1d5a2c"
+   },
+   {
+    "change": "led_rot",
+    "when": "see_red",
+    "glow": 1,
+    "color": "#ff3b30"
+   },
+   {
+    "change": "led_rot",
+    "when": "not(see_red)",
+    "glow": 0,
+    "color": "#6e1d18"
+   },
+   {
+    "screen": "notice",
+    "text": "Therme in Ordnung"
+   },
+   {
+    "screen": "notice",
+    "when": "dark",
+    "text": "Grün ist aus"
+   },
+   {
+    "screen": "notice",
+    "when": "alarm",
+    "text": "Störung Therme!"
+   },
+   {
+    "change": "notice",
+    "when": "alarm",
+    "color": "#a3261d"
+   },
+   {
+    "sound": "ping",
+    "when": "alarm"
+   }
+  ]
+ },
+ "sounds": {
+  "ping": [
+   {
+    "wave": "sine",
+    "t": [
+     0,
+     "0.18 s"
+    ],
+    "for": "0.3 s",
+    "frequency": [
+     "880 Hz",
+     "870 Hz"
+    ],
+    "level": [
+     0.15,
+     0
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "title": "Störung melden",
+   "duration": "9 s",
+   "expect": [
+    "joint of slide under 1.5 mm"
+   ],
+   "steps": [
+    {
+     "t": "0.8 s",
+     "for": "0.4 s",
+     "push": "fault_key",
+     "force": [
+      0,
+      "2 N",
+      0
+     ],
+     "button": "Störung ein/aus"
+    }
+   ]
+  },
+  {
+   "title": "Abnehmen",
+   "duration": "8 s",
+   "expect": [
+    "joint of slide under 1.5 mm"
+   ],
+   "camera": {
+    "from": [
+     "-16 deg",
+     "11 deg"
+    ],
+    "at": [
+     "grundplatte",
+     "20 mm",
+     "0 mm",
+     0
+    ],
+    "span": "190 mm"
+   },
+   "props": {
+    "phone": null,
+    "notice": null
+   },
+   "steps": [
+    {
+     "t": "0.8 s",
+     "for": "1.5 s",
+     "drive": "slide",
+     "to": "43 mm",
+     "grip": "halter",
+     "button": "Abziehen",
+     "hand": false
+    },
+    {
+     "t": "4.2 s",
+     "for": "1.5 s",
+     "drive": "slide",
+     "to": 0,
+     "grip": "halter",
+     "button": "Aufschieben",
+     "hand": false
+    }
+   ],
+   "electronics": {
+    "outputs": [
+     {
+      "change": "boiler_green",
+      "glow": 1,
+      "color": "#3dff6a"
+     },
+     {
+      "change": "boiler_red",
+      "when": "blink",
+      "glow": 1,
+      "color": "#ff3b30"
+     },
+     {
+      "change": "led_gruen",
+      "when": "see_green",
+      "glow": 1,
+      "color": "#3ddc62"
+     },
+     {
+      "change": "led_gruen",
+      "when": "not(see_green)",
+      "glow": 0,
+      "color": "#1d5a2c"
+     },
+     {
+      "change": "led_rot",
+      "when": "see_red",
+      "glow": 1,
+      "color": "#ff3b30"
+     },
+     {
+      "change": "led_rot",
+      "when": "not(see_red)",
+      "glow": 0,
+      "color": "#6e1d18"
+     }
+    ]
+   }
+  }
+ ]
+}

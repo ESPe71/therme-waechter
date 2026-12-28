@@ -1,0 +1,93 @@
+partdown 3
+// Hauptteil: z = -4 ist die Rückseite zur Grundplatte, x zeigt nach rechts, y nach oben
+part "Halter" {
+  material "PLA"
+  color "#2a2a2c"
+  made by print(walls: 4, infill: 100, supports: false)
+
+  param pitch = 13.8 mm in 13..15 mm "Lochabstand Mitte bis Mitte"
+  param ldr_d = 4.9 mm in 4..6 mm "LDR Durchmesser"
+  param ldr_flat = 4.2 mm in 3..4.6 mm "LDR über die Abflachung"
+  param gap = 0.4 mm in 0.2..0.8 mm "Spiel der LDR-Tasche"
+  param depth = 11.4 mm in 11..14 mm "Tiefe bis zum Deckel"
+  param pcb_z = 6 mm in 5.9..7 mm "Auflage der Platine"
+
+  let spots = [[-pitch / 2, 0], [pitch / 2, 0]]
+
+  sketch plan on xy(-4 mm) { outline = rect(39 mm, 37.4 mm, center: [0, 2.7 mm], corner: 3 mm) }
+  body = extrude(plan, depth + 4 mm)
+
+  // Nuten für die Schienen, oben läuft die 45-Grad-Schräge bis zur Oberkante weiter
+  sketch groove_plan on yz {
+    upper = polygon([[23 mm, -5 mm], [14.2 mm, -5 mm], [14.2 mm, -2.8 mm], [13.2 mm, -1.8 mm], [23 mm, 8 mm]])
+    lower = polygon([[-17 mm, -5 mm], [-14.2 mm, -5 mm], [-14.2 mm, -2.8 mm], [-13.2 mm, -1.8 mm], [-17 mm, 2 mm]])
+  }
+  grooves = cut(groove_plan)
+
+  // Freiraum links für den Anschlag der Grundplatte
+  sketch stop_plan on xz { room = polygon([[-20.5 mm, -5 mm], [-17.7 mm, -5 mm], [-17.7 mm, -0.8 mm], [-20.5 mm, 2 mm]]) }
+  stop_room = cut(stop_plan)
+
+  // Einführschräge und Rastkerbe für die Federzunge
+  sketch catch_plan on xy(-2.6 mm) {
+    lead = polygon([[-18.5 mm, -15 mm], [-15.9 mm, -15 mm], [-15.9 mm, -14.2 mm], [-17.7 mm, -12.9 mm], [-18.5 mm, -12.9 mm]])
+    notch = circle(r: 1.35 mm, center: [15.5 mm, -14.9 mm])
+  }
+  catches = cut(catch_plan, depth: 2 mm)
+
+  // Raum für den D1 mini
+  sketch board_plan on body.top { room = rect(35.1 mm, 26 mm, center: [0, -1.2 mm], corner: 0.5 mm) }
+  board_room = cut(board_plan, depth: depth - 2.7 mm)
+
+  // Auflagen: unter der Antennenseite und oben rechts
+  sketch ledge_plan on xy(2.7 mm) {
+    left = rect(2.6 mm, 26.4 mm, center: [-16.4 mm, -1.2 mm])
+    right = rect(7 mm, 1.7 mm, center: [14.2 mm, 11.1 mm])
+  }
+  ledges = extrude(ledge_plan, pcb_z - 2.7 mm)
+
+  // Falz für die lichtdichte Abdeckung der LDRs
+  sketch cover_plan on xy(2.7 mm) { seat = rect(26.4 mm, 12.4 mm, corner: 1 mm) }
+  cover_seat = cut(cover_plan, depth: 1.2 mm)
+
+  // Getrennte Kammern, damit Grün nicht auf Rot streut
+  sketch chamber_plan on xy(1.5 mm) {
+    room = rect(9 mm, 10 mm, corner: 1 mm)
+    rooms = repeat(room, at: spots)
+  }
+  chambers = cut(chamber_plan, depth: 2.3 mm)
+
+  // Taschen, in denen die LDRs mit der Schlangenlinie nach unten sitzen
+  sketch pocket_plan on xy(-0.8 mm) {
+    seat = rect(ldr_d + gap, ldr_flat + gap, corner: 2 mm)
+    seats = repeat(seat, at: spots)
+  }
+  pockets = cut(pocket_plan, depth: 2.2 mm)
+
+  // Lichtöffnungen, etwas länglich wegen der Messtoleranz
+  sketch window_plan on xy(-2.5 mm) {
+    window = slot(from: [-0.3 mm, 0], to: [0.3 mm, 0], width: 3.6 mm)
+    windows = repeat(window, at: spots)
+  }
+  windows = cut(window_plan, depth: 2 mm)
+
+  // Raum für die Anzeige-LEDs, hinten schräg wie die Außenseite
+  sketch led_plan on yz { room = polygon([[12.9 mm, 12 mm], [12.9 mm, 2.7 mm], [15.8 mm, 2.7 mm], [19.8 mm, 6.7 mm], [19.8 mm, 12 mm]]) }
+  led_room = cut(led_plan, depth: 35.1 mm, both: true)
+
+  // Kabeldurchgang von der Platine zu den LEDs
+  sketch pass_plan on xy(6 mm) { way = rect(12 mm, 3 mm, center: [0, 12.3 mm]) }
+  pass = cut(pass_plan, depth: 3.3 mm)
+
+  // Öffnung rechts für den Micro-USB-Stecker samt Griffstück
+  sketch usb_plan on yz(20.5 mm) { plug = rect(12 mm, 8.8 mm, center: [-1.2 mm, 4.65 mm], corner: 1.5 mm) }
+  usb = cut(usb_plan, depth: 3.6 mm)
+
+  frame print_bed = place(origin: [0, 0, -4 mm], z: [0, 0, -1])
+  frame along = place(origin: [0, 0, 0], z: [1, 0, 0])
+  frame back = place(origin: [0, 0, depth], z: [0, 0, 1])
+  frame cover = place(origin: [0, 0, 1.5 mm], z: [0, 0, 1])
+  frame board = place(origin: [0, -1.2 mm, pcb_z], z: [0, 0, 1])
+  frame left_seat = place(origin: [-pitch / 2, 0, -3 mm], z: [0, 0, 1])
+  frame right_seat = place(origin: [pitch / 2, 0, -3 mm], z: [0, 0, 1])
+}

@@ -1,0 +1,15 @@
+partdown 3
+part "LDR" {
+  material "Ceramic" (density: 3000 kg/m3)
+  color "#c98b5f"
+  bought
+  // rough: Dicke angenommen, nicht gemessen; Anschlussdrähte weggelassen
+  param t = 2 mm in 1.5..3 mm "Dicke"
+  sketch plan on xy {
+    disc = circle(d: 4.9 mm)
+    flats = rect(6 mm, 4.2 mm)
+    outline = disc & flats
+  }
+  disc = extrude(plan, t)
+  frame face = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

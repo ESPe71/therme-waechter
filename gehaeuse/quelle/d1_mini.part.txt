@@ -1,0 +1,14 @@
+partdown 3
+// Platzhalter nach Foto: Antenne links, USB rechts, Modul nach vorne
+part "D1 mini" {
+  material "FR4"
+  color "#1d4f91"
+  bought "D1 mini (ESP8266), vorhanden"
+  sketch pcb_plan on xy { outline = polygon([[-17.25 mm, -12.8 mm], [9.65 mm, -12.8 mm], [9.65 mm, -10.6 mm], [17.25 mm, -10.6 mm], [17.25 mm, 12.8 mm], [-17.25 mm, 12.8 mm]]) }
+  pcb = extrude(pcb_plan, 1 mm)
+  sketch module_plan on pcb.top { module = rect(24.3 mm, 15.6 mm, center: [-5.1 mm, 0.4 mm]) }
+  module = extrude(module_plan, 3.3 mm)
+  sketch usb_plan on pcb.bottom { usb = rect(5.5 mm, 7.6 mm, center: [14.5 mm, 0]) }
+  usb = extrude(usb_plan, 3 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

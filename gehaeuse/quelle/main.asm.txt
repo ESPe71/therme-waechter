@@ -1,0 +1,21 @@
+partdown 3
+assembly "Sensorhalter" {
+  use grundplatte = part("grundplatte.part")
+  use halter = part("halter.part")
+  use abdeckung = part("abdeckung.part")
+  use d1_mini = part("d1_mini.part")
+  use deckel = part("deckel.part")
+  use ldr_rot = part("ldr.part")
+  use ldr_gruen = part("ldr.part")
+  use led_rot = part("led_rot.part")
+  use led_gruen = part("led_gruen.part")
+  joint slide = prismatic(grundplatte.along, halter.along, limit: 0..45 mm, same_way: true)
+  joint cover = fixed(halter.cover, abdeckung.seat, same_way: true)
+  joint board = fixed(halter.board, d1_mini.seat, same_way: true)
+  joint lid = fixed(halter.back, deckel.seat, same_way: true)
+  joint red = fixed(halter.left_seat, ldr_rot.face, same_way: true)
+  joint green = fixed(halter.right_seat, ldr_gruen.face, same_way: true)
+  joint show_red = fixed(deckel.led_left, led_rot.collar, same_way: true)
+  joint show_green = fixed(deckel.led_right, led_gruen.collar, same_way: true)
+  // Die Rippen am Deckel überlappen den Halter mit Absicht um 0,1 mm und klemmen ihn
+}

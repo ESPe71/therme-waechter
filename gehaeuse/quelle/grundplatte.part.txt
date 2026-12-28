@@ -1,0 +1,47 @@
+partdown 3
+// Grundplatte: z = -5.8 klebt auf der Frontklappe, das Hauptteil kommt von rechts
+part "Grundplatte" {
+  material "PLA"
+  color "#55565a"
+  made by print(walls: 4, infill: 100, supports: false)
+
+  param pitch = 13.8 mm in 13..15 mm "Lochabstand Mitte bis Mitte"
+  param click = 0.35 mm in 0.2..0.8 mm "Eingriff der Raste"
+
+  // Platte, 0,2 mm Luft zum Hauptteil
+  sketch plan on xy(-5.8 mm) { outline = rect(39 mm, 32 mm, center: [0, 0], corner: 3 mm) }
+  plate = extrude(plan, 1.6 mm)
+
+  // Schienen mit 45-Grad-Haken, 0,25 mm Spiel je Seite
+  sketch rail_plan on yz {
+    upper = polygon([[17 mm, -5 mm], [14.45 mm, -5 mm], [14.45 mm, -2.7 mm], [13.55 mm, -1.8 mm], [15.05 mm, -0.3 mm], [17 mm, -0.3 mm]])
+    lower = polygon([[-17 mm, -5 mm], [-14.45 mm, -5 mm], [-14.45 mm, -2.7 mm], [-13.55 mm, -1.8 mm], [-15.05 mm, -0.3 mm], [-17 mm, -0.3 mm]])
+  }
+  rails = extrude(rail_plan, 41 mm, both: true)
+
+  // Anschlag links
+  sketch stop_plan on xy(-5 mm) { wall = rect(2.6 mm, 31 mm, center: [-19.2 mm, 0]) }
+  stop = extrude(stop_plan, 4 mm)
+
+  // Schlitz macht das rechte Ende der unteren Schiene zur Federzunge
+  sketch slit_plan on xy(-4 mm) { slit = rect(15.5 mm, 1.25 mm, center: [12.75 mm, -13.825 mm]) }
+  slit = cut(slit_plan, depth: 3 mm)
+
+  // Rastnase auf der Federzunge
+  sketch bump_plan on xy(-5.8 mm) { bump = circle(r: 1.2 mm, center: [15.5 mm, -15.4 mm + click]) }
+  bump = extrude(bump_plan, 2.9 mm)
+
+  // Außenform wie das Hauptteil
+  sketch trim_plan on xy { outline = rect(39 mm, 32 mm, center: [0, 0], corner: 3 mm) }
+  trim = cut(trim_plan, outside: true)
+
+  // Lichtöffnungen vor den LEDs der Therme
+  sketch window_plan on xy(-4 mm) {
+    window = slot(from: [-0.4 mm, 0], to: [0.4 mm, 0], width: 3.8 mm)
+    windows = repeat(window, at: [[-pitch / 2, 0], [pitch / 2, 0]])
+  }
+  windows = cut(window_plan, depth: 3 mm)
+
+  frame print_bed = place(origin: [0, 0, -5.8 mm], z: [0, 0, -1])
+  frame along = place(origin: [0, 0, 0], z: [1, 0, 0])
+}

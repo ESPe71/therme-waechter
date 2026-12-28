@@ -1,0 +1,17 @@
+partdown 3
+// Trennt die LDRs lichtdicht vom D1 mini
+part "LDR-Abdeckung" {
+  material "PLA"
+  color "#77787d"
+  made by print(walls: 4, infill: 100, supports: false)
+  param pitch = 13.8 mm in 13..15 mm "Lochabstand Mitte bis Mitte"
+  sketch plan on xy { outline = rect(26 mm, 12 mm, corner: 0.8 mm) }
+  plate = extrude(plan, 1.2 mm)
+  // Durchlässe für die LDR-Drähte
+  sketch notch_plan on plate.top {
+    way = rect(3.4 mm, 3 mm, center: [0, -5.3 mm])
+    ways = repeat(way, at: [[-pitch / 2, 0], [pitch / 2, 0]])
+  }
+  notches = cut(notch_plan)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

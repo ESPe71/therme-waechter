@@ -1,0 +1,57 @@
+partdown 3
+// Deckel: z = 0 liegt auf dem Hauptteil auf, die Außenseite zeigt nach +z
+part "Deckel" {
+  material "PLA"
+  color "#3a3a3d"
+  made by print(walls: 4, infill: 100, supports: false)
+
+  param pitch = 13.8 mm in 13..15 mm "Lochabstand Mitte bis Mitte"
+  param led_d = 5.3 mm in 5..5.8 mm "Bohrung für 5-mm-LED"
+  param t = 1.6 mm in 1.2..3 mm "Dicke"
+  param led_len = 8 mm in 7..9 mm "LED Länge über dem Kragen"
+  param dome = 2.5 mm in 1.5..5 mm "Überstand der LED-Kuppel"
+  param press = 4.3 mm in 3..4.4 mm "Länge der Platinenhalter"
+
+  sketch plan on xy { outline = rect(39 mm, 37.4 mm, center: [0, 2.7 mm], corner: 3 mm) }
+  plate = extrude(plan, t)
+
+  // Zapfen, die die Platine an ihren freien Ecken niederhalten
+  sketch hold_plan on xy {
+    low_left = rect(2.5 mm, 4.4 mm, center: [-16.05 mm, -11.8 mm])
+    top_left = rect(2.5 mm, 3.8 mm, center: [-16.05 mm, 9.7 mm])
+    top_right = rect(6.2 mm, 1.7 mm, center: [14.1 mm, 10.75 mm])
+  }
+  holders = extrude(hold_plan, press, down: true)
+
+  // Kurzer Zapfen rechts unten, nur zum Ausrichten
+  sketch guide_plan on xy { low_right = rect(6.5 mm, 1.5 mm, center: [13.75 mm, -13.25 mm]) }
+  guide = extrude(guide_plan, 2.6 mm, down: true)
+
+  // Block, der die LEDs versenkt: ihr Kragen liegt an seiner Unterseite an
+  sketch led_block_plan on xy { block = rect(34.6 mm, 6.5 mm, center: [0, 16.35 mm], corner: 0.8 mm) }
+  led_block = extrude(led_block_plan, led_len - dome - t, down: true)
+
+  // Schmale Rippen klemmen den Deckel
+  sketch rib_plan on xy {
+    a = circle(d: 1 mm, center: [-17.15 mm, 16.35 mm])
+    b = circle(d: 1 mm, center: [17.15 mm, 16.35 mm])
+    c = circle(d: 1 mm, center: [-16 mm, -13.8 mm])
+    d = circle(d: 1 mm, center: [13.7 mm, -13.8 mm])
+  }
+  ribs = extrude(rib_plan, 2.2 mm, down: true)
+
+  // Bohrungen für die Anzeige-LEDs
+  led_holes = hole(plate.top, at: [[-pitch / 2, 16.3 mm], [pitch / 2, 16.3 mm]], d: led_d)
+
+  // Beschriftung: links Rot, rechts Grün
+  sketch label_plan on plate.top {
+    red = text("R", height: 6 mm, font: bold, at: [-pitch / 2, 4 mm], align: center)
+    green = text("G", height: 6 mm, font: bold, at: [pitch / 2, 4 mm], align: center)
+  }
+  labels = cut(label_plan, depth: 0.4 mm)
+
+  frame print_bed = place(origin: [0, 0, t], z: [0, 0, 1])
+  frame led_left = place(origin: [-pitch / 2, 16.3 mm, t + dome - led_len], z: [0, 0, 1])
+  frame led_right = place(origin: [pitch / 2, 16.3 mm, t + dome - led_len], z: [0, 0, 1])
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}
