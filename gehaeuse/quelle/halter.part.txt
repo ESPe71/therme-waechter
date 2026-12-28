@@ -83,6 +83,13 @@ part "Halter" {
   sketch usb_plan on yz(20.5 mm) { plug = rect(12 mm, 8.8 mm, center: [-1.2 mm, 4.65 mm], corner: 1.5 mm) }
   usb = cut(usb_plan, depth: 3.6 mm)
 
+  // Lüftung unten, nur vor der Platine, damit kein Licht zu den LDRs fällt
+  sketch vent_plan on xz(15.1 mm) {
+    slit = rect(3.6 mm, 2.8 mm)
+    slits = repeat(slit, at: [[-11 mm, 8.9 mm], [-5 mm, 8.9 mm], [1 mm, 8.9 mm], [7 mm, 8.9 mm]])
+  }
+  vents = cut(vent_plan, depth: 2.4 mm, both: true)
+
   frame print_bed = place(origin: [0, 0, -4 mm], z: [0, 0, -1])
   frame along = place(origin: [0, 0, 0], z: [1, 0, 0])
   frame back = place(origin: [0, 0, depth], z: [0, 0, 1])

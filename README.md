@@ -6,7 +6,7 @@
 
 ## Stand
 
-- Gehäuse Version 6: am Rechner geprüft, noch nicht gedruckt.
+- Gehäuse Version 7: am Rechner geprüft, noch nicht gedruckt.
 - Firmware: `esphome config` ist gültig und die Störungslogik ist simuliert. Noch nicht kompiliert und nicht auf Hardware getestet.
 - Offen: Vorwiderstände der LDRs ausmessen, Automation für die Push-Nachrichten in Home Assistant.
 
@@ -44,6 +44,8 @@ Druckdateien liegen in `gehaeuse/druck`, die 3MF enthält alle vier Teile. Schwa
 Die Quelle in `gehaeuse/quelle` ist im Partdown-Format der 3D-Builds-Artefakte von Claude.
 
 Maße: 39 × 37,4 × 18,8 mm, dazu LED-Kuppeln (2,5 mm) und Klebeband.
+
+Lüftung: Einlass unten, Auslass vorne unter den LEDs. Die Schlitze liegen vor der Platine, damit kein Raumlicht direkt auf die LDRs fällt.
 
 1. LDRs in die Taschen legen, Schlangenlinie zur Therme.
 2. Drähte durch die Kerben der LDR-Abdeckung führen, Abdeckung einkleben.

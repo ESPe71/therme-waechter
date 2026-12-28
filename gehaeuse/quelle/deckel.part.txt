@@ -45,10 +45,17 @@ part "Deckel" {
 
   // Beschriftung: links Rot, rechts Grün
   sketch label_plan on plate.top {
-    red = text("R", height: 6 mm, font: bold, at: [-pitch / 2, 4 mm], align: center)
-    green = text("G", height: 6 mm, font: bold, at: [pitch / 2, 4 mm], align: center)
+    red = text("R", height: 6 mm, font: bold, at: [-pitch / 2, 1 mm], align: center)
+    green = text("G", height: 6 mm, font: bold, at: [pitch / 2, 1 mm], align: center)
   }
   labels = cut(label_plan, depth: 0.4 mm)
+
+  // Lüftung oben über dem Funkmodul, dahinter schirmt die Platine die LDRs ab
+  sketch vent_plan on plate.top {
+    slit = slot(from: [-1.6 mm, 0], to: [1.6 mm, 0], width: 1.8 mm)
+    slits = repeat(slit, at: [[-8.1 mm, 9.7 mm], [-2.7 mm, 9.7 mm], [2.7 mm, 9.7 mm], [8.1 mm, 9.7 mm]])
+  }
+  vents = cut(vent_plan, depth: t)
 
   frame print_bed = place(origin: [0, 0, t], z: [0, 0, 1])
   frame led_left = place(origin: [-pitch / 2, 16.3 mm, t + dome - led_len], z: [0, 0, 1])
