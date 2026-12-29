@@ -6,7 +6,8 @@
 
 ## Stand
 
-- Gehäuse Version 7: am Rechner geprüft, noch nicht gedruckt.
+- Gehäuse Version 7 in ABS gedruckt: LDRs und LEDs passen. Die Raste griff nicht, der Deckel saß etwas locker.
+- Version 8 behebt beides, noch nicht gedruckt. Neu sind nur Grundplatte und Deckel, Hauptteil und LDR-Abdeckung sind unverändert.
 - Firmware: `esphome config` ist gültig und die Störungslogik ist simuliert. Noch nicht kompiliert und nicht auf Hardware getestet.
 - Offen: Vorwiderstände der LDRs ausmessen, Automation für die Push-Nachrichten in Home Assistant.
 
@@ -46,7 +47,7 @@ Druckdateien liegen in `gehaeuse/druck`, die 3MF enthält alle vier Teile.
 
 | Druckeinstellung | Wert |
 |---|---|
-| Material | PETG, schwarz (wichtig für die Lichtdichtheit) |
+| Material | ABS (gedruckt) oder PETG, schwarz (wichtig für die Lichtdichtheit) |
 | Wandlinien | 4 |
 | Deck- und Bodenschichten | je 5 bis 6 bei 0,2 mm Schichthöhe |
 | Füllung | 25 bis 30 %, z. B. Gyroid |

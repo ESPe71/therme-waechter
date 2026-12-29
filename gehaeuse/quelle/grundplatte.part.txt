@@ -1,21 +1,21 @@
 partdown 3
 // Grundplatte: z = -5.8 klebt auf der Frontklappe, das Hauptteil kommt von rechts
 part "Grundplatte" {
-  material "PLA"
+  material "ABS"
   color "#55565a"
   made by print(walls: 4, infill: 25, supports: false)
 
   param pitch = 13.8 mm in 13..15 mm "Lochabstand Mitte bis Mitte"
-  param click = 0.35 mm in 0.2..0.8 mm "Eingriff der Raste"
+  param click = 0.75 mm in 0.4..0.9 mm "Eingriff der Raste"
 
   // Platte, 0,2 mm Luft zum Hauptteil
   sketch plan on xy(-5.8 mm) { outline = rect(39 mm, 32 mm, center: [0, 0], corner: 3 mm) }
   plate = extrude(plan, 1.6 mm)
 
-  // Schienen mit 45-Grad-Haken, 0,25 mm Spiel je Seite
+  // Schienen mit 45-Grad-Haken, 0,15 mm Spiel je Seite
   sketch rail_plan on yz {
-    upper = polygon([[17 mm, -5 mm], [14.45 mm, -5 mm], [14.45 mm, -2.7 mm], [13.55 mm, -1.8 mm], [15.05 mm, -0.3 mm], [17 mm, -0.3 mm]])
-    lower = polygon([[-17 mm, -5 mm], [-14.45 mm, -5 mm], [-14.45 mm, -2.7 mm], [-13.55 mm, -1.8 mm], [-15.05 mm, -0.3 mm], [-17 mm, -0.3 mm]])
+    upper = polygon([[17 mm, -5 mm], [14.35 mm, -5 mm], [14.35 mm, -2.7 mm], [13.45 mm, -1.8 mm], [14.95 mm, -0.3 mm], [17 mm, -0.3 mm]])
+    lower = polygon([[-17 mm, -5 mm], [-14.35 mm, -5 mm], [-14.35 mm, -2.7 mm], [-13.45 mm, -1.8 mm], [-14.95 mm, -0.3 mm], [-17 mm, -0.3 mm]])
   }
   rails = extrude(rail_plan, 41 mm, both: true)
 
@@ -24,7 +24,7 @@ part "Grundplatte" {
   stop = extrude(stop_plan, 4 mm)
 
   // Schlitz macht das rechte Ende der unteren Schiene zur Federzunge
-  sketch slit_plan on xy(-4 mm) { slit = rect(15.5 mm, 1.25 mm, center: [12.75 mm, -13.825 mm]) }
+  sketch slit_plan on xy(-4 mm) { slit = rect(15.5 mm, 1.6 mm, center: [12.75 mm, -13.55 mm]) }
   slit = cut(slit_plan, depth: 3 mm)
 
   // Rastnase auf der Federzunge

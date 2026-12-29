@@ -1,7 +1,7 @@
 partdown 3
 // Deckel: z = 0 liegt auf dem Hauptteil auf, die Außenseite zeigt nach +z
 part "Deckel" {
-  material "PLA"
+  material "ABS"
   color "#3a3a3d"
   made by print(walls: 4, infill: 25, supports: false)
 
@@ -33,10 +33,10 @@ part "Deckel" {
 
   // Schmale Rippen klemmen den Deckel
   sketch rib_plan on xy {
-    a = circle(d: 1 mm, center: [-17.15 mm, 16.35 mm])
-    b = circle(d: 1 mm, center: [17.15 mm, 16.35 mm])
-    c = circle(d: 1 mm, center: [-16 mm, -13.8 mm])
-    d = circle(d: 1 mm, center: [13.7 mm, -13.8 mm])
+    a = circle(d: 1 mm, center: [-17.25 mm, 16.35 mm])
+    b = circle(d: 1 mm, center: [17.25 mm, 16.35 mm])
+    c = circle(d: 1 mm, center: [-16 mm, -13.9 mm])
+    d = circle(d: 1 mm, center: [13.7 mm, -13.9 mm])
   }
   ribs = extrude(rib_plan, 2.2 mm, down: true)
 
