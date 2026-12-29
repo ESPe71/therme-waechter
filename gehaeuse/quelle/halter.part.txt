@@ -3,7 +3,7 @@ partdown 3
 part "Halter" {
   material "PLA"
   color "#2a2a2c"
-  made by print(walls: 4, infill: 100, supports: false)
+  made by print(walls: 4, infill: 25, supports: false)
 
   param pitch = 13.8 mm in 13..15 mm "Lochabstand Mitte bis Mitte"
   param ldr_d = 4.9 mm in 4..6 mm "LDR Durchmesser"

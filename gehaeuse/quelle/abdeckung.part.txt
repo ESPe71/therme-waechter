@@ -3,7 +3,7 @@ partdown 3
 part "LDR-Abdeckung" {
   material "PLA"
   color "#77787d"
-  made by print(walls: 4, infill: 100, supports: false)
+  made by print(walls: 4, infill: 25, supports: false)
   param pitch = 13.8 mm in 13..15 mm "Lochabstand Mitte bis Mitte"
   sketch plan on xy { outline = rect(26 mm, 12 mm, corner: 0.8 mm) }
   plate = extrude(plan, 1.2 mm)
