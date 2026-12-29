@@ -12,6 +12,8 @@
 
 ## Aufbau
 
+![Verdrahtungsschema: D1 mini mit zwei LDRs und zwei Anzeige-LEDs](bilder/verdrahtung.svg)
+
 | D1 mini | Anschluss |
 |---|---|
 | D1 (GPIO5) | LDR vor der grünen LED |
