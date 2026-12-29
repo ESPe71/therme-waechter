@@ -42,7 +42,15 @@ Von vorne gesehen ist links Rot (Störung) und rechts Grün (Betrieb).
 
 ![Schnitt](bilder/schnitt.png)
 
-Druckdateien liegen in `gehaeuse/druck`, die 3MF enthält alle vier Teile. Schwarz, 100 % Füllung, ohne Stützen, am besten PETG.
+Druckdateien liegen in `gehaeuse/druck`, die 3MF enthält alle vier Teile. 
+| Druckeinstellung | Wert |
+|---|---|
+| Material | PETG, schwarz (wichtig für die Lichtdichtheit) |
+| Wandlinien | 4 |
+| Deck- und Bodenschichten | je 5 bis 6 bei 0,2 mm Schichthöhe |
+| Füllung | 25 bis 30 %, z. B. Gyroid |
+| Stützen | keine |
+
 Die Quelle in `gehaeuse/quelle` ist im Partdown-Format der 3D-Builds-Artefakte von Claude.
 
 Maße: 39 × 37,4 × 18,8 mm, dazu LED-Kuppeln (2,5 mm) und Klebeband.
