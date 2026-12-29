@@ -42,7 +42,8 @@ Von vorne gesehen ist links Rot (Störung) und rechts Grün (Betrieb).
 
 ![Schnitt](bilder/schnitt.png)
 
-Druckdateien liegen in `gehaeuse/druck`, die 3MF enthält alle vier Teile. 
+Druckdateien liegen in `gehaeuse/druck`, die 3MF enthält alle vier Teile.
+
 | Druckeinstellung | Wert |
 |---|---|
 | Material | PETG, schwarz (wichtig für die Lichtdichtheit) |
