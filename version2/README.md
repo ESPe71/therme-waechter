@@ -12,4 +12,4 @@ Ziel: weniger loses Löten, beide LDRs analog messen, kein Streulicht von den An
 
 Firmware: [therme-test.yaml](therme-test.yaml), zeigt „Licht Rot“ und „Licht Grün“ in Volt. Hell ergibt eine hohe, dunkel eine niedrige Spannung.
 
-Stand: Konfiguration geprüft, noch nicht kompiliert und nicht an der Hardware getestet.
+Stand: Firmware kompiliert (ESPHome 2026.12.3), noch nicht an der Hardware getestet.
