@@ -8,7 +8,7 @@
 
 - Gehäuse Version 7 in ABS gedruckt: LDRs und LEDs passen. Die Raste griff nicht, der Deckel saß etwas locker.
 - Version 8 ist gedruckt und passt besser. Neu sind nur Grundplatte und Deckel, Hauptteil und LDR-Abdeckung sind unverändert.
-- Firmware: `esphome config` ist gültig und die Störungslogik ist simuliert. Noch nicht kompiliert und nicht auf Hardware getestet.
+- Firmware kompiliert und auf dem D1 mini in Betrieb, Gerät in Home Assistant eingebunden. LDR-Erkennung und Anzeige-LEDs noch nicht an der Hardware getestet.
 - LDRs ausgemessen, Vorwiderstände festgelegt: R1 = 330 kΩ, R2 = 1 MΩ.
 - Offen: Automation für die Push-Nachrichten in Home Assistant.
 
@@ -93,6 +93,12 @@ Lüftung: Einlass unten, Auslass vorne unter den LEDs. Die Schlitze liegen vor d
    - Die Widerstände liegen quer in der LED-Kammer. Alle blanken Stellen isolieren.
    - Die Drähte gehen durch die Öffnung in der Zwischenwand und unter der Platine entlang. Etwa 5 cm Reserve lassen, damit sich der Deckel abnehmen lässt.
 5. **D1 mini anschließen und einlegen**
+
+   ![Gesamtschema: D1 mini von hinten mit R1 bis R4, beiden LDRs, beiden Anzeige-LEDs und allen Verbindungen zu G](bilder/gesamtschema.svg)
+
+   - USB vorher abziehen. Das Bild zeigt die Rückseite, auf der gelötet wird.
+   - An G kommen vier Anschlüsse zusammen. Die beiden schwarzen LDR-Drähte und die beiden kurzen LED-Beine jeweils vorher verbinden, dann gehen nur zwei Drähte an G. Direkt daneben liegt 5V, dort kommt nichts hin.
+   - Vor dem Einstecken von USB prüfen, dass zwischen 3V3 und G kein Durchgang ist.
    - Drähte direkt anlöten, ohne Stiftleisten. Unter der Platine sind 3,3 mm Platz, auch für R1 und R2. Von hinten gesehen liegen die Pins spiegelverkehrt.
    - Metallmodul nach vorne, USB nach rechts. Danach den Deckel aufdrücken.
 6. **Grundplatte** mit doppelseitigem Klebeband aufkleben. Die beiden Lichtöffnungen und die Rastzunge unten rechts frei lassen.

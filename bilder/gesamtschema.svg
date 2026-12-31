@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 1035" width="1180" height="1035" font-family="Arial, Helvetica, sans-serif"><rect width="1180" height="1035" fill="#fff"/><text x="40" y="44" text-anchor="start" font-size="26" fill="#0f172a" font-weight="700">Gesamtschema: D1 mini von HINTEN gesehen</text>
+<text x="40" y="72" text-anchor="start" font-size="16" fill="#475569" font-weight="400">Das ist die Seite ohne Metallmodul. Hier liegen später die Drähte und Widerstände, USB zeigt nach links.</text>
+<rect x="120" y="320" width="590" height="320" rx="16" fill="#1d4f91" stroke="none" stroke-width="2"/>
+<rect x="100" y="450" width="60" height="66" rx="5" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+<text x="130" y="489" text-anchor="middle" font-size="15" fill="#0f172a" font-weight="700">USB</text>
+<circle cx="170" cy="350" r="11" fill="#fbbf24" stroke="#fff" stroke-width="2"/><circle cx="170" cy="350" r="4" fill="#1d4f91"/>
+<circle cx="170" cy="610" r="11" fill="#fbbf24" stroke="#fff" stroke-width="2"/><circle cx="170" cy="610" r="4" fill="#1d4f91"/>
+<circle cx="240" cy="350" r="11" fill="#fbbf24" stroke="#fff" stroke-width="2"/><circle cx="240" cy="350" r="4" fill="#1d4f91"/>
+<circle cx="240" cy="610" r="11" fill="#fbbf24" stroke="#fff" stroke-width="2"/><circle cx="240" cy="610" r="4" fill="#1d4f91"/>
+<circle cx="310" cy="350" r="11" fill="#fbbf24" stroke="#fff" stroke-width="2"/><circle cx="310" cy="350" r="4" fill="#1d4f91"/>
+<circle cx="310" cy="610" r="11" fill="#fbbf24" stroke="#fff" stroke-width="2"/><circle cx="310" cy="610" r="4" fill="#1d4f91"/>
+<circle cx="380" cy="350" r="11" fill="#fbbf24" stroke="#fff" stroke-width="2"/><circle cx="380" cy="350" r="4" fill="#1d4f91"/>
+<circle cx="380" cy="610" r="11" fill="#fbbf24" stroke="#fff" stroke-width="2"/><circle cx="380" cy="610" r="4" fill="#1d4f91"/>
+<circle cx="450" cy="350" r="11" fill="#fbbf24" stroke="#fff" stroke-width="2"/><circle cx="450" cy="350" r="4" fill="#1d4f91"/>
+<circle cx="450" cy="610" r="11" fill="#fbbf24" stroke="#fff" stroke-width="2"/><circle cx="450" cy="610" r="4" fill="#1d4f91"/>
+<circle cx="520" cy="350" r="11" fill="#fbbf24" stroke="#fff" stroke-width="2"/><circle cx="520" cy="350" r="4" fill="#1d4f91"/>
+<circle cx="520" cy="610" r="11" fill="#fbbf24" stroke="#fff" stroke-width="2"/><circle cx="520" cy="610" r="4" fill="#1d4f91"/>
+<circle cx="590" cy="350" r="11" fill="#fbbf24" stroke="#fff" stroke-width="2"/><circle cx="590" cy="350" r="4" fill="#1d4f91"/>
+<circle cx="590" cy="610" r="11" fill="#fbbf24" stroke="#fff" stroke-width="2"/><circle cx="590" cy="610" r="4" fill="#1d4f91"/>
+<circle cx="660" cy="350" r="11" fill="#fbbf24" stroke="#fff" stroke-width="2"/><circle cx="660" cy="350" r="4" fill="#1d4f91"/>
+<circle cx="660" cy="610" r="11" fill="#fbbf24" stroke="#fff" stroke-width="2"/><circle cx="660" cy="610" r="4" fill="#1d4f91"/>
+<polyline points="170,610 170,555 520,555 520,350" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="170,610 170,555 520,555 520,350" fill="none" stroke="#ea7a0c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="170,555 170,445 450,445 450,350" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="170,555 170,445 450,445 450,350" fill="none" stroke="#ea7a0c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="293" y="541" width="104" height="28" rx="12" fill="#7cc4ea" stroke="#0f172a" stroke-width="2"/>
+<rect x="305" y="542" width="8" height="26" rx="0" fill="#f97316" stroke="none" stroke-width="2"/>
+<rect x="322" y="542" width="8" height="26" rx="0" fill="#f97316" stroke="none" stroke-width="2"/>
+<rect x="339" y="542" width="8" height="26" rx="0" fill="#111" stroke="none" stroke-width="2"/>
+<rect x="356" y="542" width="8" height="26" rx="0" fill="#f97316" stroke="none" stroke-width="2"/>
+<rect x="379" y="542" width="8" height="26" rx="0" fill="#7c3f12" stroke="none" stroke-width="2"/>
+<rect x="268" y="431" width="104" height="28" rx="12" fill="#7cc4ea" stroke="#0f172a" stroke-width="2"/>
+<rect x="280" y="432" width="8" height="26" rx="0" fill="#7c3f12" stroke="none" stroke-width="2"/>
+<rect x="297" y="432" width="8" height="26" rx="0" fill="#111" stroke="none" stroke-width="2"/>
+<rect x="314" y="432" width="8" height="26" rx="0" fill="#111" stroke="none" stroke-width="2"/>
+<rect x="331" y="432" width="8" height="26" rx="0" fill="#facc15" stroke="none" stroke-width="2"/>
+<rect x="354" y="432" width="8" height="26" rx="0" fill="#7c3f12" stroke="none" stroke-width="2"/>
+<text x="345" y="530" text-anchor="middle" font-size="17" fill="#fff" font-weight="700">R1  330 kΩ</text>
+<text x="320" y="420" text-anchor="middle" font-size="17" fill="#fff" font-weight="700">R2  1 MΩ</text>
+<circle cx="345" cy="190" r="30" fill="#e3a98a" stroke="#9a4a2a" stroke-width="3"/>
+<text x="345" y="150" text-anchor="middle" font-size="17" fill="#dc2626" font-weight="700">LDR Rot</text>
+<circle cx="590" cy="190" r="30" fill="#e3a98a" stroke="#9a4a2a" stroke-width="3"/>
+<text x="590" y="150" text-anchor="middle" font-size="17" fill="#16a34a" font-weight="700">LDR Grün</text>
+<polyline points="360,200 360,250 450,250 450,350" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360,200 360,250 450,250 450,350" fill="none" stroke="#dc2626" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="330,200 330,250 240,250 240,350" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="330,200 330,250 240,250 240,350" fill="none" stroke="#111827" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="605,200 605,270 520,270 520,350" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="605,200 605,270 520,270 520,350" fill="none" stroke="#16a34a" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="575,200 575,225 425,225 425,120 240,120 240,350" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="575,200 575,225 425,225 425,120 240,120 240,350" fill="none" stroke="#111827" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="450" cy="350" r="11" fill="#dc2626" stroke="#fff" stroke-width="3"/>
+<circle cx="520" cy="350" r="11" fill="#16a34a" stroke="#fff" stroke-width="3"/>
+<circle cx="240" cy="350" r="11" fill="#111827" stroke="#fff" stroke-width="3"/>
+<circle cx="170" cy="610" r="11" fill="#ea7a0c" stroke="#fff" stroke-width="3"/>
+<circle cx="170" cy="555" r="7" fill="#ea7a0c"/>
+<path d="M156 336 l28 28 M184 336 l-28 28" stroke="#dc2626" stroke-width="5"/>
+<text x="170" y="386" text-anchor="middle" font-size="14" fill="#a9c4e6" font-weight="400">5V</text>
+<text x="192" y="616" text-anchor="start" font-size="18" fill="#fff" font-weight="700">3V3</text>
+<text x="240" y="386" text-anchor="middle" font-size="18" fill="#fff" font-weight="700">G</text>
+<text x="240" y="592" text-anchor="middle" font-size="14" fill="#a9c4e6" font-weight="400">D8</text>
+<text x="310" y="386" text-anchor="middle" font-size="14" fill="#a9c4e6" font-weight="400">D4</text>
+<text x="310" y="592" text-anchor="middle" font-size="14" fill="#a9c4e6" font-weight="400">D7</text>
+<text x="380" y="386" text-anchor="middle" font-size="14" fill="#a9c4e6" font-weight="400">D3</text>
+<text x="380" y="592" text-anchor="middle" font-size="18" fill="#fff" font-weight="700">D6</text>
+<text x="435" y="380" text-anchor="end" font-size="18" fill="#fff" font-weight="700">D2</text>
+<text x="450" y="592" text-anchor="middle" font-size="18" fill="#fff" font-weight="700">D5</text>
+<text x="536" y="380" text-anchor="start" font-size="18" fill="#fff" font-weight="700">D1</text>
+<text x="520" y="592" text-anchor="middle" font-size="14" fill="#a9c4e6" font-weight="400">D0</text>
+<text x="590" y="386" text-anchor="middle" font-size="14" fill="#a9c4e6" font-weight="400">RX</text>
+<text x="590" y="592" text-anchor="middle" font-size="14" fill="#a9c4e6" font-weight="400">A0</text>
+<text x="660" y="386" text-anchor="middle" font-size="14" fill="#a9c4e6" font-weight="400">TX</text>
+<text x="660" y="592" text-anchor="middle" font-size="14" fill="#a9c4e6" font-weight="400">RST</text>
+<text x="165" y="310" text-anchor="middle" font-size="15" fill="#dc2626" font-weight="700">nicht 5V!</text>
+<path d="M240 250 H270" stroke="#111827" stroke-width="7"/><circle cx="240" cy="250" r="8" fill="#111827"/>
+<polyline points="380,610 380,668 290,668 290,850" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="380,610 380,668 290,668 290,850" fill="none" stroke="#dc2626" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="276" y="692" width="28" height="92" rx="12" fill="#7cc4ea" stroke="#0f172a" stroke-width="2"/>
+<rect x="277" y="703" width="26" height="7" rx="0" fill="#f97316" stroke="none" stroke-width="2"/>
+<rect x="277" y="718" width="26" height="7" rx="0" fill="#f97316" stroke="none" stroke-width="2"/>
+<rect x="277" y="733" width="26" height="7" rx="0" fill="#111" stroke="none" stroke-width="2"/>
+<rect x="277" y="748" width="26" height="7" rx="0" fill="#111" stroke="none" stroke-width="2"/>
+<rect x="277" y="767" width="26" height="7" rx="0" fill="#7c3f12" stroke="none" stroke-width="2"/>
+<text x="264" y="735" text-anchor="end" font-size="17" fill="#0f172a" font-weight="700">R4</text>
+<text x="264" y="755" text-anchor="end" font-size="16" fill="#0f172a" font-weight="400">330 Ω</text>
+<polyline points="290,868 290,940" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="290,868 290,940" fill="none" stroke="#111827" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M266 878 A30 30 0 1 1 314 878 Z" fill="#dc2626" stroke="#0f172a" stroke-width="2.5"/>
+<text x="248.4" y="846" text-anchor="end" font-size="17" fill="#dc2626" font-weight="700">Anzeige-LED Rot</text>
+<text x="248.4" y="824" text-anchor="end" font-size="14" fill="#475569" font-weight="400">oben: langes Bein (+)</text>
+<text x="248.4" y="884" text-anchor="end" font-size="14" fill="#475569" font-weight="400">unten: kurzes Bein (−)</text>
+<circle cx="380" cy="610" r="11" fill="#dc2626" stroke="#fff" stroke-width="3"/>
+<polyline points="450,610 450,668 540,668 540,850" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450,610 450,668 540,668 540,850" fill="none" stroke="#16a34a" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="526" y="692" width="28" height="92" rx="12" fill="#7cc4ea" stroke="#0f172a" stroke-width="2"/>
+<rect x="527" y="703" width="26" height="7" rx="0" fill="#f97316" stroke="none" stroke-width="2"/>
+<rect x="527" y="718" width="26" height="7" rx="0" fill="#f97316" stroke="none" stroke-width="2"/>
+<rect x="527" y="733" width="26" height="7" rx="0" fill="#111" stroke="none" stroke-width="2"/>
+<rect x="527" y="748" width="26" height="7" rx="0" fill="#111" stroke="none" stroke-width="2"/>
+<rect x="527" y="767" width="26" height="7" rx="0" fill="#7c3f12" stroke="none" stroke-width="2"/>
+<text x="566" y="735" text-anchor="start" font-size="17" fill="#0f172a" font-weight="700">R3</text>
+<text x="566" y="755" text-anchor="start" font-size="16" fill="#0f172a" font-weight="400">330 Ω</text>
+<polyline points="540,868 540,940" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="540,868 540,940" fill="none" stroke="#111827" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M516 878 A30 30 0 1 1 564 878 Z" fill="#16a34a" stroke="#0f172a" stroke-width="2.5"/>
+<text x="581.6" y="846" text-anchor="start" font-size="17" fill="#16a34a" font-weight="700">Anzeige-LED Grün</text>
+<text x="581.6" y="824" text-anchor="start" font-size="14" fill="#475569" font-weight="400">oben: langes Bein (+)</text>
+<text x="581.6" y="884" text-anchor="start" font-size="14" fill="#475569" font-weight="400">unten: kurzes Bein (−)</text>
+<circle cx="450" cy="610" r="11" fill="#16a34a" stroke="#fff" stroke-width="3"/>
+<path d="M540 940 H50 V120 H240" fill="none" stroke="#111827" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="290" cy="940" r="8" fill="#111827"/><circle cx="240" cy="120" r="8" fill="#111827"/>
+<text x="62" y="290" text-anchor="start" font-size="15" fill="#0f172a" font-weight="700">G (Masse)</text>
+<text x="770" y="120" text-anchor="start" font-size="20" fill="#0f172a" font-weight="700">Alle Verbindungen</text>
+<rect x="770" y="138" width="52" height="28" rx="6" fill="#ea7a0c" stroke="none" stroke-width="2"/>
+<text x="796" y="158" text-anchor="middle" font-size="16" fill="#fff" font-weight="700">3V3</text>
+<text x="836" y="158" text-anchor="start" font-size="16" fill="#0f172a" font-weight="400">R1 und R2, je ein Bein</text>
+<rect x="770" y="178" width="52" height="28" rx="6" fill="#16a34a" stroke="none" stroke-width="2"/>
+<text x="796" y="198" text-anchor="middle" font-size="16" fill="#fff" font-weight="700">D1</text>
+<text x="836" y="198" text-anchor="start" font-size="16" fill="#0f172a" font-weight="400">R1 (330 kΩ) + grüner Draht LDR Grün</text>
+<rect x="770" y="218" width="52" height="28" rx="6" fill="#dc2626" stroke="none" stroke-width="2"/>
+<text x="796" y="238" text-anchor="middle" font-size="16" fill="#fff" font-weight="700">D2</text>
+<text x="836" y="238" text-anchor="start" font-size="16" fill="#0f172a" font-weight="400">R2 (1 MΩ) + roter Draht LDR Rot</text>
+<rect x="770" y="258" width="52" height="28" rx="6" fill="#16a34a" stroke="none" stroke-width="2"/>
+<text x="796" y="278" text-anchor="middle" font-size="16" fill="#fff" font-weight="700">D5</text>
+<text x="836" y="278" text-anchor="start" font-size="16" fill="#0f172a" font-weight="400">R3 (330 Ω), dann langes Bein LED Grün</text>
+<rect x="770" y="298" width="52" height="28" rx="6" fill="#dc2626" stroke="none" stroke-width="2"/>
+<text x="796" y="318" text-anchor="middle" font-size="16" fill="#fff" font-weight="700">D6</text>
+<text x="836" y="318" text-anchor="start" font-size="16" fill="#0f172a" font-weight="400">R4 (330 Ω), dann langes Bein LED Rot</text>
+<rect x="770" y="350" width="370" height="168" rx="10" fill="#f1f5f9" stroke="#0f172a" stroke-width="2"/>
+<rect x="784" y="364" width="52" height="28" rx="6" fill="#111827" stroke="none" stroke-width="2"/>
+<text x="810" y="384" text-anchor="middle" font-size="16" fill="#fff" font-weight="700">G</text>
+<text x="850" y="384" text-anchor="start" font-size="16" fill="#0f172a" font-weight="700">4 Drähte kommen hier zusammen</text>
+<text x="788" y="418" text-anchor="start" font-size="16" fill="#0f172a" font-weight="400">1.  schwarzer Draht LDR Grün</text>
+<text x="788" y="442" text-anchor="start" font-size="16" fill="#0f172a" font-weight="400">2.  schwarzer Draht LDR Rot</text>
+<text x="788" y="466" text-anchor="start" font-size="16" fill="#0f172a" font-weight="400">3.  kurzes Bein Anzeige-LED Grün</text>
+<text x="788" y="490" text-anchor="start" font-size="16" fill="#0f172a" font-weight="400">4.  kurzes Bein Anzeige-LED Rot</text>
+<g transform="translate(0,140)">
+<text x="770" y="440" text-anchor="start" font-size="20" fill="#0f172a" font-weight="700">Kontrolle von vorne</text>
+<text x="770" y="462" text-anchor="start" font-size="14" fill="#475569" font-weight="400">Mit Metallmodul oben ist alles gespiegelt:</text>
+<rect x="770" y="478" width="330" height="130" rx="8" fill="#1d4f91" stroke="none" stroke-width="2"/>
+<rect x="778" y="512" width="190" height="62" rx="4" fill="#cbd5e1" stroke="none" stroke-width="2"/>
+<text x="873" y="549" text-anchor="middle" font-size="14" fill="#0f172a" font-weight="400">Metallmodul</text>
+<rect x="1082" y="526" width="32" height="34" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+<text x="1120" y="549" text-anchor="start" font-size="14" fill="#0f172a" font-weight="700">USB</text>
+<circle cx="795" cy="490" r="6" fill="#fbbf24" stroke="#fff" stroke-width="1.5"/>
+<text x="795" y="507" text-anchor="middle" font-size="11" fill="#fff" font-weight="400">TX</text>
+<circle cx="795" cy="596" r="6" fill="#fbbf24" stroke="#fff" stroke-width="1.5"/>
+<text x="795" y="588" text-anchor="middle" font-size="11" fill="#fff" font-weight="400">RST</text>
+<circle cx="835" cy="490" r="6" fill="#fbbf24" stroke="#fff" stroke-width="1.5"/>
+<text x="835" y="507" text-anchor="middle" font-size="11" fill="#fff" font-weight="400">RX</text>
+<circle cx="835" cy="596" r="6" fill="#fbbf24" stroke="#fff" stroke-width="1.5"/>
+<text x="835" y="588" text-anchor="middle" font-size="11" fill="#fff" font-weight="400">A0</text>
+<circle cx="875" cy="490" r="6" fill="#16a34a" stroke="#fff" stroke-width="1.5"/>
+<text x="875" y="507" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">D1</text>
+<circle cx="875" cy="596" r="6" fill="#fbbf24" stroke="#fff" stroke-width="1.5"/>
+<text x="875" y="588" text-anchor="middle" font-size="11" fill="#fff" font-weight="400">D0</text>
+<circle cx="915" cy="490" r="6" fill="#dc2626" stroke="#fff" stroke-width="1.5"/>
+<text x="915" y="507" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">D2</text>
+<circle cx="915" cy="596" r="6" fill="#16a34a" stroke="#fff" stroke-width="1.5"/>
+<text x="915" y="588" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">D5</text>
+<circle cx="955" cy="490" r="6" fill="#fbbf24" stroke="#fff" stroke-width="1.5"/>
+<text x="955" y="507" text-anchor="middle" font-size="11" fill="#fff" font-weight="400">D3</text>
+<circle cx="955" cy="596" r="6" fill="#dc2626" stroke="#fff" stroke-width="1.5"/>
+<text x="955" y="588" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">D6</text>
+<circle cx="995" cy="490" r="6" fill="#fbbf24" stroke="#fff" stroke-width="1.5"/>
+<text x="995" y="507" text-anchor="middle" font-size="11" fill="#fff" font-weight="400">D4</text>
+<circle cx="995" cy="596" r="6" fill="#fbbf24" stroke="#fff" stroke-width="1.5"/>
+<text x="995" y="588" text-anchor="middle" font-size="11" fill="#fff" font-weight="400">D7</text>
+<circle cx="1035" cy="490" r="6" fill="#111827" stroke="#fff" stroke-width="1.5"/>
+<text x="1035" y="507" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">G</text>
+<circle cx="1035" cy="596" r="6" fill="#fbbf24" stroke="#fff" stroke-width="1.5"/>
+<text x="1035" y="588" text-anchor="middle" font-size="11" fill="#fff" font-weight="400">D8</text>
+<circle cx="1075" cy="490" r="6" fill="#fbbf24" stroke="#fff" stroke-width="1.5"/>
+<text x="1075" y="507" text-anchor="middle" font-size="11" fill="#fff" font-weight="400">5V</text>
+<circle cx="1075" cy="596" r="6" fill="#ea7a0c" stroke="#fff" stroke-width="1.5"/>
+<text x="1075" y="588" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">3V3</text>
+</g>
+<text x="40" y="990" text-anchor="start" font-size="16" fill="#334155" font-weight="400">Alle Beine und Drähte isolieren, Kreuzungen dürfen sich nicht berühren.  Punkt = verbunden. Lage der LDRs nur schematisch.</text>
+<text x="40" y="1014" text-anchor="start" font-size="16" fill="#334155" font-weight="400">Vor dem Einstecken von USB: Zwischen 3V3 und G darf kein Durchgang sein.</text></svg>
