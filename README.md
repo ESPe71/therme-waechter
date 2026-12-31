@@ -7,7 +7,7 @@
 ## Stand
 
 - Gehäuse Version 7 in ABS gedruckt: LDRs und LEDs passen. Die Raste griff nicht, der Deckel saß etwas locker.
-- Version 8 behebt beides, noch nicht gedruckt. Neu sind nur Grundplatte und Deckel, Hauptteil und LDR-Abdeckung sind unverändert.
+- Version 8 ist gedruckt und passt besser. Neu sind nur Grundplatte und Deckel, Hauptteil und LDR-Abdeckung sind unverändert.
 - Firmware: `esphome config` ist gültig und die Störungslogik ist simuliert. Noch nicht kompiliert und nicht auf Hardware getestet.
 - Offen: Vorwiderstände der LDRs ausmessen, Automation für die Push-Nachrichten in Home Assistant.
 
