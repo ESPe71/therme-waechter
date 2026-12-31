@@ -8,8 +8,9 @@
 #                                GND
 # LED an  -> LDR niederohmig -> Pin LOW   (daher inverted: true)
 # LED aus -> LDR hochohmig   -> Pin HIGH
+# R: Grün 330 kOhm, Rot 1 MOhm (im Gehäuse ausgemessen)
 #
-# Anzeige-LEDs:  Pin --[ 470 Ohm ]--|>|-- GND  (D5 = Grün, D6 = Rot)
+# Anzeige-LEDs:  Pin --[ 330 Ohm ]--|>|-- GND  (D5 = Grün, D6 = Rot)
 # Sie zeigen die LEDs der Therme 1:1 an, auch ohne WLAN.
 
 substitutions:

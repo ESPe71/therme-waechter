@@ -13,7 +13,7 @@
 <circle cx="490" cy="140" r="5" fill="#dc2626"/>
 <rect x="200" y="126" width="90" height="28" rx="2" fill="#fff" stroke="#0f172a" stroke-width="2.5"/>
 <text x="245" y="145" text-anchor="middle" font-size="15" fill="#0f172a" font-weight="700">R2</text>
-<text x="245" y="118" text-anchor="middle" font-size="14" fill="#0f172a">100 kΩ *</text>
+<text x="245" y="118" text-anchor="middle" font-size="14" fill="#0f172a">1 MΩ *</text>
 <rect x="670" y="126" width="90" height="28" rx="2" fill="#fef3c7" stroke="#0f172a" stroke-width="2.5"/>
 <text x="715" y="145" text-anchor="middle" font-size="15" fill="#0f172a" font-weight="700">LDR</text>
 <path d="M690 100 l10 18 m-1 -8 l1 8 l-7 -4" fill="none" stroke="#dc2626" stroke-width="2"/>
@@ -28,7 +28,7 @@
 <circle cx="440" cy="230" r="5" fill="#15803d"/>
 <rect x="200" y="216" width="90" height="28" rx="2" fill="#fff" stroke="#0f172a" stroke-width="2.5"/>
 <text x="245" y="235" text-anchor="middle" font-size="15" fill="#0f172a" font-weight="700">R1</text>
-<text x="245" y="208" text-anchor="middle" font-size="14" fill="#0f172a">100 kΩ *</text>
+<text x="245" y="208" text-anchor="middle" font-size="14" fill="#0f172a">330 kΩ *</text>
 <rect x="670" y="216" width="90" height="28" rx="2" fill="#fef3c7" stroke="#0f172a" stroke-width="2.5"/>
 <text x="715" y="235" text-anchor="middle" font-size="15" fill="#0f172a" font-weight="700">LDR</text>
 <path d="M690 190 l10 18 m-1 -8 l1 8 l-7 -4" fill="none" stroke="#15803d" stroke-width="2"/>
@@ -93,7 +93,7 @@
 <path d="M380 702 l-16 -10 m8 0 l-8 0 l3 7" fill="none" stroke="#15803d" stroke-width="2"/>
 <path d="M380 714 l-16 -10 m8 0 l-8 0 l3 7" fill="none" stroke="#15803d" stroke-width="2"/>
 <text x="374" y="640" text-anchor="end" font-size="15" fill="#0f172a" font-weight="700">R3</text>
-<text x="374" y="659" text-anchor="end" font-size="14" fill="#0f172a">470 Ω</text>
+<text x="374" y="659" text-anchor="end" font-size="14" fill="#0f172a">330 Ω</text>
 <text x="352" y="706" text-anchor="end" font-size="15" fill="#15803d" font-weight="700">Anzeige-LED Grün</text>
 <text x="352" y="725" text-anchor="end" font-size="13" fill="#475569">langes Bein zum Widerstand</text>
 <path d="M540 520 V590 H630 V615" fill="none" stroke="#dc2626" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
@@ -105,10 +105,10 @@
 <path d="M650 702 l16 -10 m-8 0 l8 0 l-3 7" fill="none" stroke="#dc2626" stroke-width="2"/>
 <path d="M650 714 l16 -10 m-8 0 l8 0 l-3 7" fill="none" stroke="#dc2626" stroke-width="2"/>
 <text x="656" y="640" text-anchor="start" font-size="15" fill="#0f172a" font-weight="700">R4</text>
-<text x="656" y="659" text-anchor="start" font-size="14" fill="#0f172a">470 Ω</text>
+<text x="656" y="659" text-anchor="start" font-size="14" fill="#0f172a">330 Ω</text>
 <text x="678" y="706" text-anchor="start" font-size="15" fill="#dc2626" font-weight="700">Anzeige-LED Rot</text>
 <text x="678" y="725" text-anchor="start" font-size="13" fill="#475569">langes Bein zum Widerstand</text>
 <circle cx="630" cy="780" r="5" fill="#334155"/>
-<text x="40" y="822" text-anchor="start" font-size="14" fill="#475569">* Startwert. Endgültigen Wert nach der LDR-Messung wählen: R = √(R hell × R dunkel).</text>
+<text x="40" y="822" text-anchor="start" font-size="14" fill="#475569">* Gewählt nach der LDR-Messung im Gehäuse. Andere LDRs brauchen eventuell andere Werte, siehe README.</text>
 <text x="40" y="844" text-anchor="start" font-size="14" fill="#475569">Punkt = verbunden, Bogen = Kreuzung ohne Verbindung. Von der Rückseite der Platine gesehen liegen die Pins spiegelverkehrt.</text>
 </svg>

@@ -9,7 +9,8 @@
 - Gehäuse Version 7 in ABS gedruckt: LDRs und LEDs passen. Die Raste griff nicht, der Deckel saß etwas locker.
 - Version 8 ist gedruckt und passt besser. Neu sind nur Grundplatte und Deckel, Hauptteil und LDR-Abdeckung sind unverändert.
 - Firmware: `esphome config` ist gültig und die Störungslogik ist simuliert. Noch nicht kompiliert und nicht auf Hardware getestet.
-- Offen: Vorwiderstände der LDRs ausmessen, Automation für die Push-Nachrichten in Home Assistant.
+- LDRs ausgemessen, Vorwiderstände festgelegt: R1 = 330 kΩ, R2 = 1 MΩ.
+- Offen: Automation für die Push-Nachrichten in Home Assistant.
 
 ## Aufbau
 
@@ -19,12 +20,18 @@
 |---|---|
 | D1 (GPIO5) | LDR vor der grünen LED |
 | D2 (GPIO4) | LDR vor der roten LED |
-| D5 (GPIO14) | grüne Anzeige-LED über 470 Ω nach G |
-| D6 (GPIO12) | rote Anzeige-LED über 470 Ω nach G |
+| D5 (GPIO14) | grüne Anzeige-LED über 330 Ω nach G |
+| D6 (GPIO12) | rote Anzeige-LED über 330 Ω nach G |
 
 Je LDR: `3V3 – R – Pin – LDR – G`. Beleuchtet liegt der Pin auf Low.
-Startwert für R sind 100 kΩ. Besser ist R = √(R_hell × R_dunkel), gemessen im gedruckten Gehäuse.
-Hell muss der LDR unter R/3 liegen, dunkel über 3 × R.
+
+| | LDR hell | LDR dunkel | Vorwiderstand |
+|---|---|---|---|
+| Grün (D1) | 63 kΩ | 1,5 bis 1,6 MΩ | R1 = 330 kΩ |
+| Rot (D2) | 570 Ω mit eigener LED | 14,9 MΩ | R2 = 1 MΩ |
+
+Bei anderen LDRs neu messen: Hell muss der LDR unter R/3 liegen, dunkel über 3 × R. Guter Mittelwert ist R = √(R_hell × R_dunkel).
+R2 ist bewusst größer gewählt, weil die rote LED der Therme schwächer sein dürfte als die Test-LED. Mit 1 MΩ wird Rot bis etwa 320 kΩ erkannt.
 
 Von vorne gesehen ist links Rot (Störung) und rechts Grün (Betrieb).
 
@@ -74,15 +81,15 @@ Lüftung: Einlass unten, Auslass vorne unter den LEDs. Die Schlitze liegen vor d
    - Beide Drähte eines LDR flach nach oben durch dieselbe Kerbe führen und nicht einklemmen. Die Kerben zeigen zu den Anzeige-LEDs.
    - Grün geht an D1, Rot an D2, der jeweils zweite Draht an G. Die Polung ist egal.
    - Abdeckung erst nur mit Klebeband fixieren und nach dem Messen festkleben.
-3. **LDRs messen,** bevor sie an den D1 mini kommen, siehe unten. Danach R1 und R2 auswählen.
+3. **LDRs messen,** bevor sie an den D1 mini kommen, siehe unten. Die Werte für R1 und R2 stehen oben unter „Aufbau“, bei anderen LDRs neu bestimmen.
 4. **Anzeige-LEDs einsetzen**
 
    ![Anzeige-LEDs einschieben, im Deckel verbinden und Drähte unter der Platine zu D5, D6 und G führen](bilder/led-einbau.svg)
 
-   - Zuerst testen: 3V3 über 470 Ω an das lange Bein, G an das kurze.
+   - Zuerst testen: 3V3 über 330 Ω an das lange Bein, G an das kurze.
    - Von innen in den Deckel schieben, bis der Kragen am Block anliegt. Rot sitzt links, Grün rechts. Von innen gesehen ist das vertauscht.
    - Die kurzen Beine und die abgeflachten Seiten zeigen zueinander. Außen am Kragen festkleben.
-   - Kurze Beine verbinden und gemeinsam an G führen. Lange Beine über je 470 Ω an D5 (Grün) und D6 (Rot).
+   - Kurze Beine verbinden und gemeinsam an G führen. Lange Beine über je 330 Ω an D5 (Grün) und D6 (Rot).
    - Die Widerstände liegen quer in der LED-Kammer. Alle blanken Stellen isolieren.
    - Die Drähte gehen durch die Öffnung in der Zwischenwand und unter der Platine entlang. Etwa 5 cm Reserve lassen, damit sich der Deckel abnehmen lässt.
 5. **D1 mini anschließen und einlegen**
