@@ -59,8 +59,12 @@ Maße: 39 × 37,4 × 18,8 mm, dazu LED-Kuppeln (2,5 mm) und Klebeband.
 
 Lüftung: Einlass unten, Auslass vorne unter den LEDs. Die Schlitze liegen vor der Platine, damit kein Raumlicht direkt auf die LDRs fällt.
 
-1. LDRs in die Taschen legen, Schlangenlinie zur Therme.
-2. Drähte durch die Kerben der LDR-Abdeckung führen, Abdeckung einkleben.
+### Zusammenbau
+
+![LDRs einkleben, Drähte nach oben führen, Abdeckung mit den Kerben nach oben einlegen](bilder/ldr-einbau.svg)
+
+1. LDRs in die Taschen legen, Schlangenlinie zur Therme. Am Rand mit wenig Heißkleber oder Sekundenkleber-Gel fixieren. Sekundenkleber vor dem Schließen auslüften lassen.
+2. Drähte durch die Kerben der LDR-Abdeckung führen und die Abdeckung einlegen, Kerben nach oben zu den Anzeige-LEDs. Erst nach dem Messen der LDRs festkleben.
 3. Drähte direkt an den D1 mini löten, ohne Stiftleisten. Darunter sind 3,3 mm Platz.
 4. D1 mini einlegen: Metallmodul nach vorne, USB nach rechts.
 5. 5-mm-LEDs in den Deckel kleben, Deckel aufdrücken.

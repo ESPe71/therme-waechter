@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 675" width="1150" height="675" font-family="Arial, Helvetica, sans-serif"><rect width="1150" height="675" fill="#fff"/><rect x="51.0" y="111.2" width="468.0" height="448.8" rx="36" fill="#26282c" stroke="none" stroke-width="2" />
+<rect x="74.4" y="226.4" width="421.2" height="312.0" rx="6.0" fill="#4b4f56" stroke="none" stroke-width="2" />
+<rect x="74.4" y="130.4" width="421.2" height="82.8" rx="3.5999999999999996" fill="#3a3d43" stroke="none" stroke-width="2" />
+<rect x="73.8" y="226.4" width="28.8" height="312.0" rx="1.2000000000000002" fill="#5d626a" stroke="none" stroke-width="2" />
+<rect x="413.4" y="226.4" width="84.0" height="20.4" rx="1.2000000000000002" fill="#5d626a" stroke="none" stroke-width="2" />
+<rect x="493.8" y="310.4" width="28.8" height="144.0" rx="2.4000000000000004" fill="#fff" stroke="none" stroke-width="2" />
+<text x="527.4" y="388.4" text-anchor="start" font-size="16" fill="#0f172a" font-weight="700">USB</text>
+<text x="285.0" y="177.8" text-anchor="middle" font-size="15" fill="#cbd5e1" font-weight="400">Kammer der Anzeige-LEDs</text>
+<rect x="131.4" y="538.4" width="43.2" height="21.6" rx="1.2000000000000002" fill="#fff" stroke="none" stroke-width="2" />
+<rect x="203.4" y="538.4" width="43.2" height="21.6" rx="1.2000000000000002" fill="#fff" stroke="none" stroke-width="2" />
+<rect x="275.4" y="538.4" width="43.2" height="21.6" rx="1.2000000000000002" fill="#fff" stroke="none" stroke-width="2" />
+<rect x="347.4" y="538.4" width="43.2" height="21.6" rx="1.2000000000000002" fill="#fff" stroke="none" stroke-width="2" />
+<rect x="126.6" y="293.6" width="316.8" height="148.8" rx="12" fill="#363940" stroke="none" stroke-width="2" />
+<rect x="148.2" y="308.0" width="108.0" height="120.0" rx="12" fill="#22242a" stroke="none" stroke-width="2" />
+<clipPath id="c-6"><rect x="166.2" y="342.8" width="72" height="50.400000000000006"/></clipPath><circle cx="202.2" cy="368.0" r="29.400000000000002" fill="#e3a98a" stroke="#9a4a2a" stroke-width="3" clip-path="url(#c-6)"/>
+<path d="M184.2 368.0 L193.2 339.2 L193.2 264.8" fill="none" stroke="#1b1c1f" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M184.2 368.0 L193.2 339.2 L193.2 264.8" fill="none" stroke="#ef4444" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M220.2 368.0 L211.2 339.2 L211.2 264.8" fill="none" stroke="#1b1c1f" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M220.2 368.0 L211.2 339.2 L211.2 264.8" fill="none" stroke="#e5e7eb" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="202.2" y="419.8" text-anchor="middle" font-size="16" fill="#ef4444" font-weight="700">LDR Rot</text>
+<rect x="313.8" y="308.0" width="108.0" height="120.0" rx="12" fill="#22242a" stroke="none" stroke-width="2" />
+<clipPath id="c6"><rect x="331.8" y="342.8" width="72" height="50.400000000000006"/></clipPath><circle cx="367.8" cy="368.0" r="29.400000000000002" fill="#e3a98a" stroke="#9a4a2a" stroke-width="3" clip-path="url(#c6)"/>
+<path d="M349.8 368.0 L358.8 339.2 L358.8 264.8" fill="none" stroke="#1b1c1f" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M349.8 368.0 L358.8 339.2 L358.8 264.8" fill="none" stroke="#22c55e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M385.8 368.0 L376.8 339.2 L376.8 264.8" fill="none" stroke="#1b1c1f" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M385.8 368.0 L376.8 339.2 L376.8 264.8" fill="none" stroke="#e5e7eb" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="367.8" y="419.8" text-anchor="middle" font-size="16" fill="#22c55e" font-weight="700">LDR Grün</text>
+<rect x="626.0" y="111.2" width="468.0" height="448.8" rx="36" fill="#26282c" stroke="none" stroke-width="2" />
+<rect x="649.4" y="226.4" width="421.2" height="312.0" rx="6.0" fill="#4b4f56" stroke="none" stroke-width="2" />
+<rect x="649.4" y="130.4" width="421.2" height="82.8" rx="3.5999999999999996" fill="#3a3d43" stroke="none" stroke-width="2" />
+<rect x="648.8" y="226.4" width="28.8" height="312.0" rx="1.2000000000000002" fill="#5d626a" stroke="none" stroke-width="2" />
+<rect x="988.4" y="226.4" width="84.0" height="20.4" rx="1.2000000000000002" fill="#5d626a" stroke="none" stroke-width="2" />
+<rect x="1068.8" y="310.4" width="28.8" height="144.0" rx="2.4000000000000004" fill="#fff" stroke="none" stroke-width="2" />
+<text x="1102.4" y="388.4" text-anchor="start" font-size="16" fill="#0f172a" font-weight="700">USB</text>
+<text x="860.0" y="177.8" text-anchor="middle" font-size="15" fill="#cbd5e1" font-weight="400">Kammer der Anzeige-LEDs</text>
+<rect x="706.4" y="538.4" width="43.2" height="21.6" rx="1.2000000000000002" fill="#fff" stroke="none" stroke-width="2" />
+<rect x="778.4" y="538.4" width="43.2" height="21.6" rx="1.2000000000000002" fill="#fff" stroke="none" stroke-width="2" />
+<rect x="850.4" y="538.4" width="43.2" height="21.6" rx="1.2000000000000002" fill="#fff" stroke="none" stroke-width="2" />
+<rect x="922.4" y="538.4" width="43.2" height="21.6" rx="1.2000000000000002" fill="#fff" stroke="none" stroke-width="2" />
+<rect x="653.0" y="228.8" width="414.0" height="307.20000000000005" rx="6" fill="#1d4f91" fill-opacity=".28" stroke="#93c5fd" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="756.8" y="293.6" width="40.8" height="31.2" rx="1.2000000000000002" fill="#0c0d0f" stroke="none" stroke-width="2" />
+<rect x="922.4" y="293.6" width="40.8" height="31.2" rx="1.2000000000000002" fill="#0c0d0f" stroke="none" stroke-width="2" />
+<polygon points="704.0,440.0 1016.0,440.0 1016.0,296.0 963.2,296.0 963.2,322.4 922.4,322.4 922.4,296.0 797.6,296.0 797.6,322.4 756.8,322.4 756.8,296.0 704.0,296.0" fill="#7c828c" stroke="#aab0ba" stroke-width="2" stroke-linejoin="round"/>
+<text x="860.0" y="377.6" text-anchor="middle" font-size="20" fill="#fff" font-weight="700">LDR-Abdeckung</text>
+<text x="777.2" y="346.4" text-anchor="middle" font-size="14" fill="#fff" font-weight="400">Kerbe Rot</text>
+<text x="942.8" y="346.4" text-anchor="middle" font-size="14" fill="#fff" font-weight="400">Kerbe Grün</text>
+<path d="M786.8 314.0 L786.8 285.2 L918.8 285.2 L918.8 263.6 L933.2 248.0" fill="none" stroke="#1b1c1f" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M786.8 314.0 L786.8 285.2 L918.8 285.2 L918.8 263.6 L933.2 248.0" fill="none" stroke="#e5e7eb" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M933.2 314.0 L933.2 273.2 L811.2 273.2 L811.2 248.0" fill="none" stroke="#1b1c1f" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M933.2 314.0 L933.2 273.2 L811.2 273.2 L811.2 248.0" fill="none" stroke="#22c55e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M767.6 314.0 L767.6 261.2 L841.6 261.2 L841.6 248.0" fill="none" stroke="#1b1c1f" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M767.6 314.0 L767.6 261.2 L841.6 261.2 L841.6 248.0" fill="none" stroke="#ef4444" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M952.4 314.0 L952.4 261.2 L933.2 248.0" fill="none" stroke="#1b1c1f" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M952.4 314.0 L952.4 261.2 L933.2 248.0" fill="none" stroke="#e5e7eb" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="811.2" cy="245.6" r="8" fill="#22c55e" stroke="#fff" stroke-width="2.5"/>
+<path d="M811.2 234.8 V215.6" stroke="#fff" stroke-width="1.5"/>
+<text x="811.2" y="210.8" text-anchor="middle" font-size="15" fill="#fff" font-weight="700">D1</text>
+<circle cx="841.6" cy="245.6" r="8" fill="#ef4444" stroke="#fff" stroke-width="2.5"/>
+<path d="M841.6 234.8 V215.6" stroke="#fff" stroke-width="1.5"/>
+<text x="841.6" y="210.8" text-anchor="middle" font-size="15" fill="#fff" font-weight="700">D2</text>
+<circle cx="933.1" cy="245.6" r="8" fill="#e5e7eb" stroke="#fff" stroke-width="2.5"/>
+<path d="M933.1 234.8 V215.6" stroke="#fff" stroke-width="1.5"/>
+<text x="933.1" y="210.8" text-anchor="middle" font-size="15" fill="#fff" font-weight="700">G</text>
+<text x="860.0" y="488.0" text-anchor="middle" font-size="14" fill="#dbeafe" font-weight="400">D1 mini liegt später hier darüber</text>
+<text x="40.0" y="44.0" text-anchor="start" font-size="26" fill="#0f172a" font-weight="700">LDRs und Abdeckung einbauen</text>
+<text x="285.0" y="90.0" text-anchor="middle" font-size="19" fill="#0f172a" font-weight="700">1. LDRs einkleben, Drähte nach oben</text>
+<text x="860.0" y="90.0" text-anchor="middle" font-size="19" fill="#0f172a" font-weight="700">2. Abdeckung einlegen, Kerben oben</text>
+<text x="40.0" y="602.0" text-anchor="start" font-size="15" fill="#475569" font-weight="400">Blick von vorne ins offene Hauptteil, USB rechts. Die Schlangenlinie der LDRs zeigt nach hinten zur Therme.</text>
+<text x="40.0" y="626.0" text-anchor="start" font-size="15" fill="#475569" font-weight="400">Grün = Signal nach D1, Rot = Signal nach D2, Hellgrau = GND (G). Jeder Draht ist isoliert, die Kreuzungen sind nicht verbunden.</text>
+<text x="40.0" y="650.0" text-anchor="start" font-size="15" fill="#475569" font-weight="400">Vereinfacht: Die Widerstände R1 und R2 von 3V3 nach D1 und D2 sind nicht gezeichnet, siehe Verdrahtungsschema.</text></svg>
