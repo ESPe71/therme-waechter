@@ -66,7 +66,7 @@ Die Dateien in `gehaeuse/entwurf/` beruhen auf Annahmen. Vor dem Druck messen:
 | LDR | 5,1 × 4,3 × 2 mm |
 | Griffstück des USB-Steckers | höchstens 12 × 10 mm |
 
-Die Raste der Grundplatte sitzt oben, damit das Gewicht auf der festen unteren Schiene liegt. Beim Aufkleben die Federzunge oben rechts frei lassen.
+Die Raste der Grundplatte sitzt oben, damit das Gewicht auf der festen unteren Schiene liegt. Beim Aufkleben die Federzunge oben rechts frei lassen. Die Zunge ist etwas straffer als bei Version 1 (Parameter `tongue`: kürzer = straffer).
 
 Montage: LDR-Beine durch LDR-Halter und Platine stecken und vorne löten. Den Deckel als Lötlehre für die Anzeige-LEDs nehmen. D1 mini aufstecken, Platine ins Hauptteil setzen, Deckel aufdrücken.
 
