@@ -92,10 +92,17 @@ part "Hauptteil" {
   sketch usb_plan on yz(right + 1 mm) { plug = rect(12.5 mm, 11 mm, center: [by, usb_z], corner: 1.5 mm) }
   usb = cut(usb_plan, depth: wall + 1.8 mm)
 
-  // Lüftung unten, nur vor der Platine, damit kein Licht zu den LDRs fällt
+  // Lüftung unten, schräg wie im Deckel, nur vor der Platine, damit kein Licht zu den LDRs fällt
+  let vent_top = depth - 4 mm
+  let vent_len = depth - front_z - 7.8 mm
   sketch vent_plan on xz(half + wall / 2 - by) {
-    slit = rect(3.6 mm, 5 mm, corner: 0.8 mm)
-    slits = repeat(slit, at: row(from: [17 mm, front_z + 6 mm], to: [38 mm, front_z + 6 mm], count: 4))
+    slit_1 = slot(from: [22.60 mm - 0.3640 * vent_len, vent_top - 1.000 * vent_len], to: [22.60 mm, vent_top], width: 1.4 mm)
+    slit_2 = slot(from: [25.80 mm - 0.3258 * vent_len, vent_top - 0.895 * vent_len], to: [25.80 mm, vent_top], width: 1.4 mm)
+    slit_3 = slot(from: [29.00 mm - 0.2875 * vent_len, vent_top - 0.790 * vent_len], to: [29.00 mm, vent_top], width: 1.4 mm)
+    slit_4 = slot(from: [32.20 mm - 0.2493 * vent_len, vent_top - 0.685 * vent_len], to: [32.20 mm, vent_top], width: 1.4 mm)
+    slit_5 = slot(from: [35.40 mm - 0.2111 * vent_len, vent_top - 0.580 * vent_len], to: [35.40 mm, vent_top], width: 1.4 mm)
+    slit_6 = slot(from: [38.60 mm - 0.1729 * vent_len, vent_top - 0.475 * vent_len], to: [38.60 mm, vent_top], width: 1.4 mm)
+    slit_7 = slot(from: [41.80 mm - 0.1347 * vent_len, vent_top - 0.370 * vent_len], to: [41.80 mm, vent_top], width: 1.4 mm)
   }
   vents = cut(vent_plan, depth: wall + 1 mm, both: true)
 
