@@ -1,0 +1,14 @@
+partdown 3
+part "Buchsenleiste" {
+  material "PBT" (density: 1300 kg/m3)
+  color "#1b1b1d"
+  bought
+  designation "Buchsenleiste 8-polig, Raster 2,54 mm, {tall:mm} mm hoch"
+  use halter = part("halter.part")
+  let tall = halter.socket_h
+  sketch plan on xy { outline = rect(20.3 mm, 2.5 mm) }
+  body = extrude(plan, halter.socket_h)
+  sketch slot_plan on body.top { slots = repeat(rect(0.9 mm, 0.9 mm), at: row(from: [-8.89 mm, 0], to: [8.89 mm, 0], count: 8)) }
+  openings = cut(slot_plan, depth: 3 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

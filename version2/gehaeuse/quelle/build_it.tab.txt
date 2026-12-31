@@ -5,16 +5,6 @@
  "format": "4.163",
  "buy": [
   {
-   "name": "Widerstand 330 Ω, 1/4 W",
-   "count": 2,
-   "note": "Je einer für die rote und die grüne Anzeige-LED"
-  },
-  {
-   "name": "Buchsenleiste 8-polig, Raster 2,54 mm",
-   "count": 2,
-   "note": "8,5 mm hoch, darauf steckt der D1 mini"
-  },
-  {
    "name": "Isolierte Litze, dünn (ca. 0,14 mm²)",
    "count": 1,
    "note": "Etwa 0,5 m, am besten in mehreren Farben"
@@ -65,6 +55,22 @@
     {
      "on": "platine",
      "up": "+z"
+    },
+    {
+     "add": [
+      "widerstand_rot",
+      "widerstand_gruen"
+     ],
+     "on": "platine",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "buchse_oben",
+      "buchse_unten"
+     ],
+     "on": "platine",
+     "from": "+z"
     }
    ]
   },
