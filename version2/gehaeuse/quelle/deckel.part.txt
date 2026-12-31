@@ -92,10 +92,15 @@ part "Deckel" {
   }
   labels = cut(label_plan, depth: 0.4 mm)
 
-  // Lüftung über dem D1 mini, weit weg von den LDRs
+  // Lüftung über dem D1 mini, schräg wie der Blitz und nach rechts kürzer, weit weg von den LDRs
   sketch vent_plan on plate.top {
-    slit = slot(from: [0, -4 mm], to: [0, 4 mm], width: 1.8 mm)
-    slits = repeat(slit, at: row(from: [17.5 mm, 12 mm], to: [39.1 mm, 12 mm], count: 7))
+    slit_1 = slot(from: [16.81 mm, -1.40 mm], to: [22.60 mm, 14.5 mm], width: 1.4 mm)
+    slit_2 = slot(from: [20.67 mm, 0.40 mm], to: [25.80 mm, 14.5 mm], width: 1.4 mm)
+    slit_3 = slot(from: [24.52 mm, 2.20 mm], to: [29.00 mm, 14.5 mm], width: 1.4 mm)
+    slit_4 = slot(from: [28.38 mm, 4.00 mm], to: [32.20 mm, 14.5 mm], width: 1.4 mm)
+    slit_5 = slot(from: [32.23 mm, 5.80 mm], to: [35.40 mm, 14.5 mm], width: 1.4 mm)
+    slit_6 = slot(from: [36.09 mm, 7.60 mm], to: [38.60 mm, 14.5 mm], width: 1.4 mm)
+    slit_7 = slot(from: [39.94 mm, 9.40 mm], to: [41.80 mm, 14.5 mm], width: 1.4 mm)
   }
   vents = cut(vent_plan, depth: t)
 
