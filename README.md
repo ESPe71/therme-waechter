@@ -67,6 +67,9 @@ Lüftung: Einlass unten, Auslass vorne unter den LEDs. Die Schlitze liegen vor d
 2. Drähte durch die Kerben der LDR-Abdeckung führen und die Abdeckung einlegen, Kerben nach oben zu den Anzeige-LEDs. Erst nach dem Messen der LDRs festkleben.
 3. Drähte direkt an den D1 mini löten, ohne Stiftleisten. Darunter sind 3,3 mm Platz.
 4. D1 mini einlegen: Metallmodul nach vorne, USB nach rechts.
-5. 5-mm-LEDs in den Deckel kleben, Deckel aufdrücken.
+5. 5-mm-LEDs von innen in den Deckel schieben, testen und außen am Kragen festkleben. Von vorne gesehen sitzt Rot links und Grün rechts. Lange Beine über 470 Ω an D5 (Grün) und D6 (Rot), kurze Beine gemeinsam an G. Alles isolieren, dann den Deckel aufdrücken.
+
+   ![Anzeige-LEDs einschieben, im Deckel verbinden und Drähte unter der Platine zu D5, D6 und G führen](bilder/led-einbau.svg)
+
 6. Grundplatte mit doppelseitigem Klebeband aufkleben. Die beiden Lichtöffnungen und die Rastzunge unten rechts frei lassen.
 7. Hauptteil von rechts einschieben, bis es einrastet.
