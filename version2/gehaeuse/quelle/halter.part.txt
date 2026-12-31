@@ -81,10 +81,10 @@ part "Hauptteil" {
   sketch stop_plan on xz { room = polygon([[left - 1 mm, -5 mm], [left + 1.8 mm, -5 mm], [left + 1.8 mm, -0.8 mm], [left - 1 mm, 2 mm]]) }
   stop_room = cut(stop_plan)
 
-  // Einführschräge und Rastkerbe für die Federzunge
+  // Einführschräge und Rastkerbe für die Federzunge oben
   sketch catch_plan on xy(-2.6 mm) {
-    lead = polygon([[dx - 18.5 mm, by - e - 15 mm], [dx - 15.9 mm, by - e - 15 mm], [dx - 15.9 mm, by - e - 14.2 mm], [dx - 17.7 mm, by - e - 12.9 mm], [dx - 18.5 mm, by - e - 12.9 mm]])
-    notch = circle(r: 1.35 mm, center: [dx + 15.5 mm, by - e - 14.9 mm])
+    lead = polygon([[dx - 18.5 mm, by + e + 15 mm], [dx - 15.9 mm, by + e + 15 mm], [dx - 15.9 mm, by + e + 14.2 mm], [dx - 17.7 mm, by + e + 12.75 mm], [dx - 18.5 mm, by + e + 12.75 mm]])
+    notch = circle(r: 1.35 mm, center: [dx + 15.5 mm, by + e + 14.75 mm])
   }
   catches = cut(catch_plan, depth: 2 mm)
 
