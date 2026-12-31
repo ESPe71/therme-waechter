@@ -1,0 +1,15 @@
+partdown 3
+part "LDR GL5528" {
+  material "Ceramic" (density: 3000 kg/m3)
+  color "#c98b5f"
+  bought "GL5528, 5 mm"
+  use halter = part("halter.part")
+  // rough: Datenblattmaß 5,1 x 4,3 mm, Beine an den langen Enden, hier weggelassen
+  sketch plan on xy {
+    disc = circle(d: 5.1 mm)
+    flats = rect(4.3 mm, 6 mm)
+    outline = disc & flats
+  }
+  disc = extrude(plan, halter.ldr_t)
+  frame face = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

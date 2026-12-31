@@ -1,0 +1,107 @@
+partdown 3
+// Deckel: z = 0 liegt auf dem Hauptteil auf, die Außenseite zeigt nach +z
+part "Deckel" {
+  material "ABS"
+  color "#3f4145"
+  made by print(walls: 4, infill: 25, supports: false)
+  use halter = part("halter.part")
+
+  param t = 1.8 mm in 1.4..3 mm "Dicke"
+  param led_d = 5.3 mm in 5..5.8 mm "Bohrung für 5-mm-LED"
+  param led_len = 8 mm in 7..9 mm "LED Länge über dem Kragen"
+  param dome = 2.5 mm in 1.5..5 mm "Überstand der LED-Kuppel"
+  param grip = 0.65 mm in 0.4..0.8 mm "Höhe der Rastwulst"
+
+  let by = 5.08 mm
+  let half = halter.board_w / 2 + halter.gap
+  let in_left = 15.24 mm - halter.board_l / 2 - halter.gap
+  let in_right = 15.24 mm + halter.board_l / 2 + 1.4 mm
+  let mid_x = (in_left + in_right) / 2
+  let long = in_right - in_left + 2 * halter.wall
+  let high = 2 * (half + halter.wall)
+  // Abstand von der Innenseite des Deckels bis zur Platine
+  let reach = halter.socket_h + halter.d1_h + 1.1 mm
+  let collar = t + dome - led_len
+  let leds = [[-6.35 mm, 12.7 mm], [6.35 mm, 12.7 mm]]
+
+  sketch plan on xy { outline = rect(long, high, center: [mid_x, by], corner: 3.5 mm) }
+  plate = extrude(plan, t)
+  soft_edge = chamfer(edges(plate.top, plate.sides), 0.8 mm)
+
+  // Pfosten links halten die Platine auf ihrer Auflage
+  sketch post_plan on xy {
+    low = rect(2.6 mm, 3 mm, center: [in_left + 1.7 mm, by - half + 1.8 mm])
+    high_post = rect(2.6 mm, 3 mm, center: [in_left + 1.7 mm, by + half - 1.8 mm])
+  }
+  posts = extrude(post_plan, reach - 0.2 mm, down: true)
+
+  // Federnde Zungen: rasten in der Wand ein und halten die Platine rechts der LEDs
+  sketch tongue_plan on xy {
+    top_tongue = rect(8 mm, 1.3 mm, center: [5 mm, by + half - 0.85 mm])
+    low_tongue = rect(8 mm, 1.3 mm, center: [5 mm, by - half + 0.85 mm])
+  }
+  tongues = extrude(tongue_plan, reach - 0.2 mm, down: true)
+
+  // Rastwülste mit 45 Grad, gehen von Hand wieder auf
+  sketch bead_plan on yz(5 mm) {
+    top_bead = polygon([[by + half - 0.3 mm, -10 mm - grip - 0.1 mm], [by + half - 0.2 mm + grip, -10 mm], [by + half - 0.3 mm, -10 mm + grip + 0.1 mm]])
+    low_bead = polygon([[by - half + 0.3 mm, -10 mm - grip - 0.1 mm], [by - half + 0.2 mm - grip, -10 mm], [by - half + 0.3 mm, -10 mm + grip + 0.1 mm]])
+  }
+  beads = extrude(bead_plan, 8 mm, both: true)
+
+  // Kurze Stege rechts richten den Deckel aus, sie enden vor dem D1 mini
+  sketch guide_plan on xy {
+    top_guide = rect(5 mm, 1.2 mm, center: [41.5 mm, by + half - 0.8 mm])
+    low_guide = rect(5 mm, 1.2 mm, center: [41.5 mm, by - half + 0.8 mm])
+  }
+  guides = extrude(guide_plan, 3 mm, down: true)
+
+  // Schmale Rippen klemmen den Deckel zusätzlich
+  sketch rib_plan on xy {
+    a = circle(d: 1 mm, center: [41.5 mm, by + half - 0.4 mm])
+    b = circle(d: 1 mm, center: [41.5 mm, by - half + 0.4 mm])
+    c = circle(d: 1 mm, center: [in_left + 0.4 mm, by + half - 2 mm])
+    d = circle(d: 1 mm, center: [in_left + 0.4 mm, by - half + 2 mm])
+  }
+  ribs = extrude(rib_plan, 2.4 mm, down: true)
+
+  // Lichtrohre um die Anzeige-LEDs, damit ihr Licht nicht im Gehäuse streut
+  sketch tube_plan on xy {
+    pipe = circle(d: 8 mm)
+    pipes = repeat(pipe, at: leds)
+  }
+  light_tubes = extrude(tube_plan, reach - 4 mm, down: true)
+
+  // Weite Bohrung bis zum Kragen der LED
+  sketch bore_plan on xy(collar) {
+    bore = circle(d: 6.3 mm)
+    bores = repeat(bore, at: leds)
+  }
+  led_bores = cut(bore_plan, depth: reach)
+
+  // Bohrungen für die LED-Kuppeln
+  led_holes = hole(plate.top, at: leds, d: led_d)
+
+  // Beschriftung: links Rot, rechts Grün
+  sketch label_plan on plate.top {
+    red = text("R", height: 5 mm, font: bold, at: [-6.35 mm, 1 mm], align: center)
+    green = text("G", height: 5 mm, font: bold, at: [6.35 mm, 1 mm], align: center)
+  }
+  labels = cut(label_plan, depth: 0.4 mm)
+
+  // Lüftung über dem D1 mini, weit weg von den LDRs
+  sketch vent_plan on plate.top {
+    slit = slot(from: [0, -4 mm], to: [0, 4 mm], width: 1.8 mm)
+    slits = repeat(slit, at: row(from: [17.5 mm, 12 mm], to: [39.1 mm, 12 mm], count: 7))
+  }
+  vents = cut(vent_plan, depth: t)
+
+  // Kerbe zum Aufhebeln mit dem Fingernagel oder einer Münze
+  sketch pry_plan on xy(0.4 mm) { pry = rect(12 mm, 2.4 mm, center: [5 mm, by - half - halter.wall]) }
+  pry_notch = cut(pry_plan, depth: 1.5 mm)
+
+  frame print_bed = place(origin: [mid_x, by, t], z: [0, 0, 1])
+  frame led_left = place(origin: [-6.35 mm, 12.7 mm, collar], z: [0, 0, 1])
+  frame led_right = place(origin: [6.35 mm, 12.7 mm, collar], z: [0, 0, 1])
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

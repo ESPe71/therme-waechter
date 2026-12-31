@@ -1,0 +1,19 @@
+partdown 3
+// rough: Maße nach Foto und Datenblattwerten, z = 0 liegt auf den Buchsenleisten
+part "D1 mini" {
+  material "FR4"
+  color "#1d4f91"
+  bought "D1 mini (ESP8266), vorhanden"
+  sketch pin_plan on xy {
+    upper = rect(20.3 mm, 2.5 mm, center: [0, 11.43 mm])
+    lower = rect(20.3 mm, 2.5 mm, center: [0, -11.43 mm])
+  }
+  pins = extrude(pin_plan, 2.6 mm)
+  sketch pcb_plan on xy(2.5 mm) { outline = rect(34.2 mm, 25.6 mm, corner: 1.5 mm) }
+  pcb = extrude(pcb_plan, 1 mm)
+  sketch module_plan on pcb.top { module = rect(24.3 mm, 15.6 mm, center: [-4.6 mm, 0]) }
+  module = extrude(module_plan, 3.3 mm)
+  sketch usb_plan on pcb.bottom { usb = rect(5.5 mm, 7.6 mm, center: [15.2 mm, 0]) }
+  usb = extrude(usb_plan, 2.7 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

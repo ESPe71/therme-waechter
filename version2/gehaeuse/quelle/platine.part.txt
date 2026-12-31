@@ -1,0 +1,25 @@
+partdown 3
+// Lochplatine aus dem Bestückungsplan: Lochraster 2,54 mm, z = 0 ist die Rückseite
+part "Lochplatine" {
+  material "FR4"
+  color "#0f5b43"
+  bought "Lochplatine 4 x 6 cm, gesägt und bestückt"
+  use halter = part("halter.part")
+  let front = halter.board_t
+  sketch pcb_plan on xy { outline = rect(halter.board_l, halter.board_w, center: [15.24 mm, 5.08 mm]) }
+  pcb = extrude(pcb_plan, front)
+  // Buchsenleisten L3 bis S3 und L12 bis S12
+  sketch socket_plan on pcb.top {
+    upper = rect(20.3 mm, 2.5 mm, center: [27.94 mm, 16.51 mm])
+    lower = rect(20.3 mm, 2.5 mm, center: [27.94 mm, -6.35 mm])
+  }
+  sockets = extrude(socket_plan, halter.socket_h)
+  // Vorwiderstände B6 bis F6 und G6 bis K6
+  sketch resistor_plan on pcb.top {
+    r_red = rect(6.5 mm, 2.3 mm, center: [-1.27 mm, 8.89 mm], corner: 0.6 mm)
+    r_green = rect(6.5 mm, 2.3 mm, center: [11.43 mm, 8.89 mm], corner: 0.6 mm)
+  }
+  resistors = extrude(resistor_plan, 2.6 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame plug = place(origin: [27.94 mm, 5.08 mm, front + halter.socket_h], z: [0, 0, 1])
+}

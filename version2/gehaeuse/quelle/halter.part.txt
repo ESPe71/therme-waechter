@@ -1,0 +1,115 @@
+partdown 3
+// Hauptteil: z = -4 ist die Rückseite zur Grundplatte, x zeigt nach rechts, y nach oben, [0, 0] liegt mitten zwischen den Therme-LEDs
+part "Hauptteil" {
+  material "ABS"
+  color "#2a2a2c"
+  made by print(walls: 4, infill: 25, supports: false)
+
+  param pitch = 13.8 mm in 13..15 mm "Abstand der Therme-LEDs"
+  param board_l = 60 mm in 55..62 mm "Platine Länge"
+  param board_w = 28 mm in 27..30 mm "Platine Höhe nach dem Sägen"
+  param board_t = 1.6 mm in 1..2 mm "Platine Dicke"
+  param standoff = 5 mm in 4.5..7 mm "LDR Abstand zur Platine"
+  param ldr_t = 2 mm in 1.6..2.6 mm "LDR Dicke"
+  param socket_h = 8.5 mm in 4..12 mm "Buchsenleiste Höhe"
+  param d1_h = 6.8 mm in 5..9 mm "D1 mini Höhe über der Buchse"
+  param gap = 0.4 mm in 0.2..0.8 mm "Luft um die Platine"
+  param wall = 2 mm in 1.6..3 mm "Wandstärke"
+
+  let bx = 15.24 mm
+  let by = 5.08 mm
+  let e = board_w / 2 - 14 mm
+  let half = board_w / 2 + gap
+  let floor_z = 1.2 mm
+  let board_z = standoff + ldr_t - 3 mm
+  let front_z = board_z + board_t
+  let depth = front_z + socket_h + d1_h + 1.1 mm
+  let in_left = bx - board_l / 2 - gap
+  let in_right = bx + board_l / 2 + 1.4 mm
+  let left = in_left - wall
+  let right = in_right + wall
+  let mid_x = (left + right) / 2
+  let long = right - left
+  let high = 2 * (half + wall)
+  let dx = left + 19.5 mm
+  let usb_z = front_z + socket_h + 1.2 mm
+  let snap_z = depth - 10 mm
+  let shafts = [[-pitch / 2, 0], [pitch / 2, 0]]
+
+  // Außenform
+  sketch plan on xy(-4 mm) { outline = rect(long, high, center: [mid_x, by], corner: 3.5 mm) }
+  body = extrude(plan, depth + 4 mm)
+
+  // Raum für Platine und D1 mini
+  sketch room_plan on body.top { room = rect(in_right - in_left, 2 * half, center: [(in_left + in_right) / 2, by], corner: 0.5 mm) }
+  board_room = cut(room_plan, depth: depth - floor_z)
+
+  // Umlaufende Auflage, auf der die Platine liegt
+  sketch ledge_plan on xy(1 mm) {
+    all = rect(in_right - in_left + 0.6 mm, 2 * half + 0.6 mm, center: [(in_left + in_right) / 2, by])
+    free = rect(52 mm, 2 * half - 3.6 mm, center: [14.6 mm, by], corner: 1 mm)
+    ring_area = all - free
+  }
+  ledge = extrude(ledge_plan, board_z - 1 mm)
+
+  // Anschlag, damit die Platine nicht nach rechts rutscht
+  sketch end_plan on xy(1 mm) { stop = rect(1.6 mm, 2 * half, center: [in_right - 0.2 mm, by]) }
+  board_end = extrude(end_plan, front_z - 1 mm)
+
+  // Schächte: jeder LDR sieht nur seine LED, dazwischen ist volles Material
+  sketch shaft_plan on xy(floor_z) {
+    shaft = rect(4.9 mm, 5.7 mm, corner: 1.8 mm)
+    pair = repeat(shaft, at: shafts)
+  }
+  ldr_shafts = cut(shaft_plan, depth: floor_z + 3 mm)
+
+  // Lichtöffnungen, etwas länglich wegen der Messtoleranz
+  sketch window_plan on xy(-2.5 mm) {
+    window = slot(from: [-0.3 mm, 0], to: [0.3 mm, 0], width: 3.6 mm)
+    windows = repeat(window, at: shafts)
+  }
+  windows = cut(window_plan, depth: 2 mm)
+
+  // Nuten für die Schienen der Grundplatte, sie enden mit den Schienen
+  sketch groove_plan on yz(19.9 mm + dx) {
+    upper = polygon([[by + e + 18 mm, -5 mm], [by + e + 14.2 mm, -5 mm], [by + e + 14.2 mm, -2.8 mm], [by + e + 13.2 mm, -1.8 mm], [by + e + 18 mm, 3 mm]])
+    lower = polygon([[by - e - 18 mm, -5 mm], [by - e - 14.2 mm, -5 mm], [by - e - 14.2 mm, -2.8 mm], [by - e - 13.2 mm, -1.8 mm], [by - e - 18 mm, 3 mm]])
+  }
+  grooves = cut(groove_plan, depth: 45 mm)
+
+  // Freiraum links für den Anschlag der Grundplatte
+  sketch stop_plan on xz { room = polygon([[left - 1 mm, -5 mm], [left + 1.8 mm, -5 mm], [left + 1.8 mm, -0.8 mm], [left - 1 mm, 2 mm]]) }
+  stop_room = cut(stop_plan)
+
+  // Einführschräge und Rastkerbe für die Federzunge
+  sketch catch_plan on xy(-2.6 mm) {
+    lead = polygon([[dx - 18.5 mm, by - e - 15 mm], [dx - 15.9 mm, by - e - 15 mm], [dx - 15.9 mm, by - e - 14.2 mm], [dx - 17.7 mm, by - e - 12.9 mm], [dx - 18.5 mm, by - e - 12.9 mm]])
+    notch = circle(r: 1.35 mm, center: [dx + 15.5 mm, by - e - 14.9 mm])
+  }
+  catches = cut(catch_plan, depth: 2 mm)
+
+  // Öffnung rechts für den Micro-USB-Stecker samt Griffstück
+  sketch usb_plan on yz(right + 1 mm) { plug = rect(12.5 mm, 11 mm, center: [by, usb_z], corner: 1.5 mm) }
+  usb = cut(usb_plan, depth: wall + 1.8 mm)
+
+  // Lüftung unten, nur vor der Platine, damit kein Licht zu den LDRs fällt
+  sketch vent_plan on xz(half + wall / 2 - by) {
+    slit = rect(3.6 mm, 5 mm, corner: 0.8 mm)
+    slits = repeat(slit, at: row(from: [17 mm, front_z + 6 mm], to: [38 mm, front_z + 6 mm], count: 4))
+  }
+  vents = cut(vent_plan, depth: wall + 1 mm, both: true)
+
+  // Rastkerben für den Deckel
+  sketch snap_plan on yz(9.6 mm) {
+    top_notch = polygon([[by + half - 0.2 mm, snap_z - 1 mm], [by + half + 0.6 mm, snap_z - 0.2 mm], [by + half + 0.6 mm, snap_z + 0.2 mm], [by + half - 0.2 mm, snap_z + 1 mm]])
+    low_notch = polygon([[by - half + 0.2 mm, snap_z - 1 mm], [by - half - 0.6 mm, snap_z - 0.2 mm], [by - half - 0.6 mm, snap_z + 0.2 mm], [by - half + 0.2 mm, snap_z + 1 mm]])
+  }
+  snaps = cut(snap_plan, depth: 9.2 mm)
+
+  frame print_bed = place(origin: [bx, by, -4 mm], z: [0, 0, -1])
+  frame along = place(origin: [0, 0, 0], z: [1, 0, 0])
+  frame front = place(origin: [0, 0, depth], z: [0, 0, 1])
+  frame board = place(origin: [0, 0, board_z], z: [0, 0, 1])
+  frame left_seat = place(origin: [-pitch / 2, 0, -3 mm], z: [0, 0, 1])
+  frame right_seat = place(origin: [pitch / 2, 0, -3 mm], z: [0, 0, 1])
+}
