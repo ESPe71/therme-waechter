@@ -1,0 +1,155 @@
+{
+ "title": "Build it",
+ "about": "Einkaufen, drucken, löten, zusammenbauen",
+ "show": "build",
+ "format": "4.163",
+ "buy": [
+  {
+   "name": "Widerstand 330 Ω, 1/4 W",
+   "count": 2,
+   "note": "Je einer für die rote und die grüne Anzeige-LED"
+  },
+  {
+   "name": "Buchsenleiste 8-polig, Raster 2,54 mm",
+   "count": 2,
+   "note": "8,5 mm hoch, darauf steckt der D1 mini"
+  },
+  {
+   "name": "Isolierte Litze, dünn (ca. 0,14 mm²)",
+   "count": 1,
+   "note": "Etwa 0,5 m, am besten in mehreren Farben"
+  },
+  {
+   "name": "USB-Netzteil 5 V, mindestens 0,5 A",
+   "count": 1
+  },
+  {
+   "name": "Micro-USB-Kabel",
+   "count": 1,
+   "note": "Griffstück höchstens 12 × 10 mm. Zum Aufspielen der Firmware muss es Daten übertragen."
+  },
+  {
+   "name": "Doppelseitiges Klebeband",
+   "count": 1,
+   "note": "Für die Grundplatte"
+  },
+  {
+   "name": "Lötzinn",
+   "count": 1
+  },
+  {
+   "name": "{material}-Filament, dunkel",
+   "parts": [
+    "grundplatte.part",
+    "halter.part",
+    "ldr_halter.part",
+    "deckel.part"
+   ],
+   "note": "Etwa {parts.mass as mass} für: {parts}",
+   "inputs": [
+    "material = ABS or PETG or PLA"
+   ]
+  }
+ ],
+ "tools": [
+  "Lötkolben",
+  "Seitenschneider",
+  "feine Säge",
+  "Multimeter"
+ ],
+ "steps": [
+  {
+   "title": "Platine sägen und bestücken",
+   "note": "Durch die Lochreihen 2 und 13 sägen, Kanten entgraten.\nDrähte, 330-Ω-Widerstände und Buchsenleisten nach dem Bestückungsplan einlöten.\nDanach mit dem Multimeter prüfen.",
+   "moves": [
+    {
+     "on": "platine",
+     "up": "+z"
+    }
+   ]
+  },
+  {
+   "title": "LDRs mit Halter einlöten",
+   "note": "Beine durch den LDR-Halter und die Platine stecken, vorne löten.\nLötstellen hinten in den Reihen 8 und 11 höchstens 1,5 mm hoch.",
+   "moves": [
+    {
+     "add": "ldr_halter",
+     "on": "platine",
+     "from": "-z"
+    },
+    {
+     "add": [
+      "ldr_rot",
+      "ldr_gruen"
+     ],
+     "on": "ldr_halter",
+     "from": "-z"
+    }
+   ]
+  },
+  {
+   "title": "Anzeige-LEDs einlöten",
+   "note": "Deckel als Lehre nehmen: LEDs in die Rohre stecken, Platine auf die Pfosten legen, hinten löten.\nLanges Bein in Reihe 5, kurzes in Reihe 4.\nDeckel wieder abnehmen.",
+   "moves": [
+    {
+     "add": [
+      "led_rot",
+      "led_gruen"
+     ],
+     "on": "platine",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "D1 mini aufstecken",
+   "note": "Metallmodul nach vorne, USB-Buchse nach rechts.",
+   "moves": [
+    {
+     "add": "d1_mini",
+     "on": "platine",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "Platine ins Hauptteil setzen",
+   "note": "Gerade einsetzen, bis sie rundum aufliegt.",
+   "moves": [
+    {
+     "add": "platine",
+     "on": "halter",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "Deckel aufdrücken",
+   "note": "Drücken, bis beide Zungen einrasten. Sie federn dabei nach innen.",
+   "moves": [
+    {
+     "add": "deckel",
+     "on": "halter",
+     "from": "+z",
+     "past": [
+      "halter"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Grundplatte ankleben, Gehäuse aufschieben",
+   "note": "Lichtöffnungen über die LEDs der Therme legen.\nFederzunge oben rechts frei von Klebeband lassen.\nGehäuse von rechts aufschieben, nicht anheben. Dann USB einstecken.\nDie Federzunge gibt beim Einrasten nach.",
+   "moves": [
+    {
+     "add": "grundplatte",
+     "on": "halter",
+     "from": "-x",
+     "past": [
+      "halter"
+     ]
+    }
+   ]
+  }
+ ]
+}

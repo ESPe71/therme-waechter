@@ -2,7 +2,8 @@ partdown 3
 part "LDR GL5528" {
   material "Ceramic" (density: 3000 kg/m3)
   color "#c98b5f"
-  bought "GL5528, 5 mm"
+  bought
+  designation "Fotowiderstand GL5528, 5 mm"
   use halter = part("halter.part")
   // rough: Datenblattmaß 5,1 x 4,3 mm, Beine an den langen Enden, hier weggelassen
   sketch plan on xy {

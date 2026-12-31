@@ -22,7 +22,20 @@ Stand: Firmware kompiliert (ESPHome 2026.12.3), noch nicht an der Hardware getes
 
 ![Rückseite](bestueckung-hinten.svg)
 
-Teile: D1 mini mit Stiftleisten, 2 Buchsenleisten 8-polig, 2 × 330 Ω, LED 5 mm rot und grün, 2 LDRs, isolierte Litze.
+Einkaufsliste:
+
+| Teil | Anzahl |
+|---|---|
+| D1 mini (ESP8266, Micro-USB) mit 2 Stiftleisten, 8-polig | 1 |
+| Lochplatine 4 × 6 cm, Raster 2,54 mm, doppelseitig | 1 |
+| Buchsenleiste 8-polig, 8,5 mm hoch | 2 |
+| Widerstand 330 Ω, 1/4 W | 2 |
+| Fotowiderstand GL5528 | 2 |
+| LED 5 mm rot / grün | je 1 |
+| Isolierte Litze, ca. 0,14 mm² | 0,5 m |
+| USB-Netzteil 5 V, mindestens 0,5 A | 1 |
+| Micro-USB-Datenkabel, Griffstück höchstens 12 × 10 mm | 1 |
+| Doppelseitiges Klebeband, Lötzinn, Filament | etwas |
 
 Reihenfolge:
 

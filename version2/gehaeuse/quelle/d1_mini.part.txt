@@ -3,7 +3,8 @@ partdown 3
 part "D1 mini" {
   material "FR4"
   color "#1d4f91"
-  bought "D1 mini (ESP8266), vorhanden"
+  bought
+  designation "D1 mini (ESP8266, Micro-USB) mit 2 Stiftleisten, 8-polig"
   sketch pin_plan on xy {
     upper = rect(20.3 mm, 2.5 mm, center: [0, 11.43 mm])
     lower = rect(20.3 mm, 2.5 mm, center: [0, -11.43 mm])

@@ -3,7 +3,8 @@ partdown 3
 part "Lochplatine" {
   material "FR4"
   color "#0f5b43"
-  bought "Lochplatine 4 x 6 cm, gesägt und bestückt"
+  bought
+  designation "Lochplatine 4 × 6 cm, Raster 2,54 mm, doppelseitig"
   use halter = part("halter.part")
   let front = halter.board_t
   sketch pcb_plan on xy { outline = rect(halter.board_l, halter.board_w, center: [15.24 mm, 5.08 mm]) }
