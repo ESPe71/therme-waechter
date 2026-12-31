@@ -26,8 +26,8 @@ Teile: D1 mini mit Stiftleisten, 2 Buchsenleisten 8-polig, 2 × 330 Ω, LED 5 mm
 
 Reihenfolge:
 
-1. Durch die Lochreihen 1 und 14 sägen, Kanten entgraten.
-2. Drähte 1 bis 7 und die beiden Widerstände einsetzen. Enden bei den LDRs (B7, G7, B10, G11, H10) vorne löten, alle anderen hinten.
+1. Durch die Lochreihen 2 und 13 sägen (Platine wird etwa 28 mm hoch), Kanten entgraten.
+2. Drähte 1 bis 7 und die beiden Widerstände einsetzen. Enden bei den LDRs (B8, G8, B11, G12, H11) vorne löten, alle anderen hinten.
 3. Buchsenleisten in L3 bis S3 und L12 bis S12 löten. Dabei den D1 mini aufstecken, damit sie gerade stehen.
 4. Lötbrücken nach den Bildern setzen.
 5. Mit dem Multimeter ohne D1 mini prüfen, siehe unten.
@@ -35,10 +35,10 @@ Reihenfolge:
 
 | Messung ohne D1 mini, ohne LDRs und LEDs | Sollwert |
 |---|---|
-| B8 – O12 (D5), G8 – P12 (D6) | Durchgang |
-| B9 – M12 (A0), G9 – M12 (A0) | Durchgang |
-| B3 – R3 (G), G3 – R3 (G) | Durchgang |
-| B4 – O3 (D2), G4 – N3 (D1) | 330 Ω |
+| B9 – O12 (D5), G9 – P12 (D6) | Durchgang |
+| B10 – M12 (A0), G10 – M12 (A0) | Durchgang |
+| B4 – R3 (G), G4 – R3 (G) | Durchgang |
+| B5 – O3 (D2), G5 – N3 (D1) | 330 Ω |
 | R3 (G) – S3 (5V), R3 (G) – S12 (3V3) | kein Durchgang |
 | M12 – O12, O12 – P12, M12 – P12, N3 – O3 | kein Durchgang |
 
