@@ -82,10 +82,12 @@ part "Deckel" {
   // Bohrungen für die LED-Kuppeln
   led_holes = hole(plate.top, at: leds, d: led_d)
 
-  // Beschriftung: links Rot, rechts Grün
+  // Symbole wie an der Therme: links Blitz für Störung, rechts Ring mit Strich für Betrieb
   sketch label_plan on plate.top {
-    red = text("R", height: 5 mm, font: bold, at: [-6.35 mm, 1 mm], align: center)
-    green = text("G", height: 5 mm, font: bold, at: [6.35 mm, 1 mm], align: center)
+    fault = polygon([[-8.3 mm, 6.2 mm], [-7.3 mm, 6.2 mm], [-7.3 mm, 2.9 mm], [-4.4 mm, 2.9 mm], [-4.4 mm, -2.2 mm], [-5.4 mm, -2.2 mm], [-5.4 mm, 1.9 mm], [-8.3 mm, 1.9 mm]])
+    outer_ring = circle(d: 8.4 mm, center: [6.35 mm, 2 mm]) - circle(d: 6.8 mm, center: [6.35 mm, 2 mm])
+    inner_ring = circle(d: 5.2 mm, center: [6.35 mm, 2 mm]) - circle(d: 3.6 mm, center: [6.35 mm, 2 mm])
+    bar = rect(0.8 mm, 2.2 mm, center: [6.35 mm, 2 mm])
   }
   labels = cut(label_plan, depth: 0.4 mm)
 
