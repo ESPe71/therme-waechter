@@ -82,12 +82,13 @@ part "Deckel" {
   // Bohrungen für die LED-Kuppeln
   led_holes = hole(plate.top, at: leds, d: led_d)
 
-  // Symbole wie an der Therme: links Blitz für Störung, rechts Ring mit Strich für Betrieb
+  // Symbole: links Blitz für Störung, rechts Ein/Aus-Zeichen für Betrieb
   sketch label_plan on plate.top {
     fault = polygon([[-4.85 mm, 6.20 mm], [-9.05 mm, 1.30 mm], [-6.70 mm, 1.30 mm], [-7.85 mm, -2.20 mm], [-3.65 mm, 2.70 mm], [-6.00 mm, 2.70 mm]])
-    outer_ring = circle(d: 8.4 mm, center: [6.35 mm, 2 mm]) - circle(d: 6.8 mm, center: [6.35 mm, 2 mm])
-    inner_ring = circle(d: 5.2 mm, center: [6.35 mm, 2 mm]) - circle(d: 3.6 mm, center: [6.35 mm, 2 mm])
-    bar = rect(0.8 mm, 2.2 mm, center: [6.35 mm, 2 mm])
+    power_ring = circle(d: 8.4 mm, center: [6.350 mm, 2.000 mm]) - circle(d: 6 mm, center: [6.350 mm, 2.000 mm]) - polygon([[6.350 mm, 2.000 mm], [9.791 mm, 6.915 mm], [2.909 mm, 6.915 mm]])
+    ring_end_right = circle(d: 1.2 mm, center: [8.415 mm, 4.949 mm])
+    ring_end_left = circle(d: 1.2 mm, center: [4.285 mm, 4.949 mm])
+    power_bar = slot(from: [6.350 mm, 2.400 mm], to: [6.350 mm, 5.600 mm], width: 1.2 mm)
   }
   labels = cut(label_plan, depth: 0.4 mm)
 
