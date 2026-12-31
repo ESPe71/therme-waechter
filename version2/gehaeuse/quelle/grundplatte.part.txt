@@ -34,7 +34,7 @@ part "Grundplatte" {
   slit = cut(slit_plan, depth: 3 mm)
 
   // Rastnase auf der Federzunge, 0,15 mm mehr Eingriff, weil das Gehäuse um sein Spiel nach unten sinkt
-  sketch bump_plan on xy(-5.8 mm) { bump = circle(r: 1.2 mm, center: [dx + 15.5 mm, by + e + 15.4 mm - click]) }
+  sketch bump_plan on xy(-5.8 mm) { bump = circle(r: 1.5 mm, center: [dx + 15.5 mm, by + e + 15.7 mm - click]) }
   bump = extrude(bump_plan, 2.9 mm)
 
   // Außenform wie das Hauptteil

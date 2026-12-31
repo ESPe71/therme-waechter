@@ -84,7 +84,7 @@ part "Hauptteil" {
   // Einführschräge und Rastkerbe für die Federzunge oben
   sketch catch_plan on xy(-2.6 mm) {
     lead = polygon([[dx - 18.5 mm, by + e + 15 mm], [dx - 15.9 mm, by + e + 15 mm], [dx - 15.9 mm, by + e + 14.2 mm], [dx - 17.7 mm, by + e + 12.75 mm], [dx - 18.5 mm, by + e + 12.75 mm]])
-    notch = circle(r: 1.35 mm, center: [dx + 15.5 mm, by + e + 14.75 mm])
+    notch = circle(r: 1.65 mm, center: [dx + 15.5 mm, by + e + 14.85 mm])
   }
   catches = cut(catch_plan, depth: 2 mm)
 
