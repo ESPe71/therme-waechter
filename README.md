@@ -61,15 +61,46 @@ Lüftung: Einlass unten, Auslass vorne unter den LEDs. Die Schlitze liegen vor d
 
 ### Zusammenbau
 
+„Links“ und „rechts“ gelten immer von vorne gesehen, mit der USB-Öffnung rechts.
+
 ![LDRs einkleben, Drähte nach oben führen, Abdeckung mit den Kerben nach oben einlegen](bilder/ldr-einbau.svg)
 
-1. LDRs in die Taschen legen, Schlangenlinie zur Therme. Am Rand mit wenig Heißkleber oder Sekundenkleber-Gel fixieren. Sekundenkleber vor dem Schließen auslüften lassen.
-2. Drähte durch die Kerben der LDR-Abdeckung führen und die Abdeckung einlegen, Kerben nach oben zu den Anzeige-LEDs. Erst nach dem Messen der LDRs festkleben.
-3. Drähte direkt an den D1 mini löten, ohne Stiftleisten. Darunter sind 3,3 mm Platz.
-4. D1 mini einlegen: Metallmodul nach vorne, USB nach rechts.
-5. 5-mm-LEDs von innen in den Deckel schieben, testen und außen am Kragen festkleben. Von vorne gesehen sitzt Rot links und Grün rechts. Lange Beine über 470 Ω an D5 (Grün) und D6 (Rot), kurze Beine gemeinsam an G. Alles isolieren, dann den Deckel aufdrücken.
+1. **LDRs einsetzen**
+   - Links sitzt der LDR für Rot, rechts neben der USB-Öffnung der für Grün. Die Schlangenlinie zeigt nach hinten zur Therme und liegt mittig in der Lichtöffnung.
+   - Mit wenig Heißkleber oder Sekundenkleber-Gel am Rand fixieren, nichts auf die Vorderseite bringen.
+   - Sekundenkleber einige Stunden offen auslüften lassen und keinen Aktivator verwenden, sonst kann ein weißer Belag den LDR trüben.
+2. **LDR-Drähte und Abdeckung**
+   - Drähte bis an den LDR isolieren und nach Rot und Grün beschriften.
+   - Beide Drähte eines LDR flach nach oben durch dieselbe Kerbe führen und nicht einklemmen. Die Kerben zeigen zu den Anzeige-LEDs.
+   - Grün geht an D1, Rot an D2, der jeweils zweite Draht an G. Die Polung ist egal.
+   - Abdeckung erst nur mit Klebeband fixieren und nach dem Messen festkleben.
+3. **LDRs messen,** bevor sie an den D1 mini kommen, siehe unten. Danach R1 und R2 auswählen.
+4. **Anzeige-LEDs einsetzen**
 
    ![Anzeige-LEDs einschieben, im Deckel verbinden und Drähte unter der Platine zu D5, D6 und G führen](bilder/led-einbau.svg)
 
-6. Grundplatte mit doppelseitigem Klebeband aufkleben. Die beiden Lichtöffnungen und die Rastzunge unten rechts frei lassen.
-7. Hauptteil von rechts einschieben, bis es einrastet.
+   - Zuerst testen: 3V3 über 470 Ω an das lange Bein, G an das kurze.
+   - Von innen in den Deckel schieben, bis der Kragen am Block anliegt. Rot sitzt links, Grün rechts. Von innen gesehen ist das vertauscht.
+   - Die kurzen Beine und die abgeflachten Seiten zeigen zueinander. Außen am Kragen festkleben.
+   - Kurze Beine verbinden und gemeinsam an G führen. Lange Beine über je 470 Ω an D5 (Grün) und D6 (Rot).
+   - Die Widerstände liegen quer in der LED-Kammer. Alle blanken Stellen isolieren.
+   - Die Drähte gehen durch die Öffnung in der Zwischenwand und unter der Platine entlang. Etwa 5 cm Reserve lassen, damit sich der Deckel abnehmen lässt.
+5. **D1 mini anschließen und einlegen**
+   - Drähte direkt anlöten, ohne Stiftleisten. Unter der Platine sind 3,3 mm Platz, auch für R1 und R2. Von hinten gesehen liegen die Pins spiegelverkehrt.
+   - Metallmodul nach vorne, USB nach rechts. Danach den Deckel aufdrücken.
+6. **Grundplatte** mit doppelseitigem Klebeband aufkleben. Die beiden Lichtöffnungen und die Rastzunge unten rechts frei lassen.
+7. **Hauptteil** von rechts einschieben, bis es einrastet.
+
+### LDRs messen
+
+Multimeter auf Widerstand stellen. Die LDRs sind noch nicht mit dem D1 mini verbunden. Pro Messung etwa 30 s warten.
+
+| Messung | LDR | Zustand | Ergebnis |
+|---|---|---|---|
+| 1 | Grün | auf der Therme, grüne LED leuchtet | Hellwert Grün |
+| 2 | Rot | auf der Therme, rote LED ist aus | Dunkelwert Rot |
+| 3 | Rot | eigene rote LED vor der Lichtöffnung | ungefährer Hellwert Rot |
+| 4 | Grün | Lichtöffnung abgedeckt | Dunkelwert Grün |
+
+„OL“ bedeutet, dass der Wert über dem Messbereich liegt. Im Dunkeln ist das normal.
+Messung 3 ist nur eine Näherung, weil die rote LED der Therme heller oder dunkler sein kann.
